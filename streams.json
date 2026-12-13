@@ -1,0 +1,1140 @@
+{
+  "items": [
+    {
+      "id": "live-2c1bf1a6fb96",
+      "title": "5Gold (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/zFLRfXh.png"
+    },
+    {
+      "id": "live-a52b15042fe5",
+      "title": "5Live (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/0yr3yvd.png"
+    },
+    {
+      "id": "live-ef8030211d27",
+      "title": "5Max (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8",
+      "posterUrl": "https://i.postimg.cc/XNmh01pH/5sport-max-il.png"
+    },
+    {
+      "id": "live-52fd2ad5e979",
+      "title": "5Plus (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/L3RA9Lv.png"
+    },
+    {
+      "id": "live-683450668535",
+      "title": "5Sport 4K (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/Msfhpqd.png"
+    },
+    {
+      "id": "live-929f8c922d6b",
+      "title": "5Sport",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/dRVsB89.png"
+    },
+    {
+      "id": "live-1db961c9bea0",
+      "title": "5Stars (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/IQtAKIa.png"
+    },
+    {
+      "id": "live-d513cdcfc18f",
+      "title": "30A Golf Kingdom (720p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://30a-tv.com/feeds/vidaa/golf.m3u8",
+      "posterUrl": "https://i.imgur.com/Lv53nh4.png"
+    },
+    {
+      "id": "live-60fd4b33c4aa",
+      "title": "A Spor SD (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8",
+      "posterUrl": "https://i.imgur.com/ZhkZzLf.png"
+    },
+    {
+      "id": "live-c4dc51617bef",
+      "title": "ACC Digital Network (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/V6Kaqha.png"
+    },
+    {
+      "id": "live-0b4b169b8738",
+      "title": "ACI Sport TV SD (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8",
+      "posterUrl": "https://i.imgur.com/U8cHMOt.png"
+    },
+    {
+      "id": "live-8a9c183cdd88",
+      "title": "ACL Cornhole TV (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8",
+      "posterUrl": "https://i.imgur.com/lBIq2ZD.png"
+    },
+    {
+      "id": "live-fd84247f3e68",
+      "title": "ADO TV (720p)",
+      "type": "live",
+      "category": "Kids;Sports",
+      "streamUrl": "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/pxFamLr.png"
+    },
+    {
+      "id": "live-ee5ad5f8cb3d",
+      "title": "Africa 24 Sport (1080p)",
+      "type": "live",
+      "category": "News;Sports",
+      "streamUrl": "https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8",
+      "posterUrl": "https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1"
+    },
+    {
+      "id": "live-e696acb5eed8",
+      "title": "Al Iraqia Sport (720p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
+      "posterUrl": "https://i.imgur.com/DrrlxTO.png"
+    },
+    {
+      "id": "live-a8b6bd07084e",
+      "title": "Alfa Sport (1080p) [Not 24/7]",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://dev.aftermind.xyz/edge-hls/unitrust/alfasports/index.m3u8?token=8TXWzhY3h6jrzqEqx",
+      "posterUrl": "https://i.imgur.com/vhMPYIW.png"
+    },
+    {
+      "id": "live-20e3fbd5f8cb",
+      "title": "American Ninja Warrior (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior",
+      "posterUrl": "https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png"
+    },
+    {
+      "id": "live-c44ae5b0645c",
+      "title": "AntenaPlay Events (576p) [Not 24/7]",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8",
+      "posterUrl": "https://static.wikia.nocookie.net/logopedia/images/8/87/Antena_Play_symbol_white_2022.svg/revision/latest/scale-to-width-down/1000?cb=20251128201145"
+    },
+    {
+      "id": "live-60276cba3a6a",
+      "title": "AntenaSport",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8",
+      "posterUrl": "https://cdn.as.ro/wp-content/themes/antenasport/images/icons-as/as.svg"
+    },
+    {
+      "id": "live-b714938e3427",
+      "title": "Arena4",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "http://88.212.7.14/live/arena4/index.m3u8",
+      "posterUrl": "https://static.wikia.nocookie.net/logopedia/images/8/8f/Arena4_2026.svg/revision/latest?cb=20260903130954"
+    },
+    {
+      "id": "live-c5764887a39b",
+      "title": "Arena Sport 1 Premium",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vhWLdkJ_3C0RZgs4W19uhl8S3kU0l__4SxERjFMDgcT6",
+      "posterUrl": "https://i.imgur.com/csv6YsL.png"
+    },
+    {
+      "id": "live-94582f01e142",
+      "title": "Arena Sport Premium M1",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vgvje3t-Jiqa5d94ZBmKAqQgIFxl-Ch6B37eGpkVDb28",
+      "posterUrl": "https://tvarenasport.mk/wp-content/themes/tvarenasport-mk/assets/channels/arena-m1.png"
+    },
+    {
+      "id": "live-39d1fa978ec7",
+      "title": "Arena Sport Premium M2",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vgvje3t-Jiqa5d94ZBmKAqR25sVNOuyj97sUY8aJBFf4",
+      "posterUrl": "https://tvarenasport.mk/wp-content/themes/tvarenasport-mk/assets/channels/arena-m2.png"
+    },
+    {
+      "id": "live-2d82597a770c",
+      "title": "Arena Sport Premium M3",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vgvje3t-Jiqa5d94ZBmKAqSVr5S9_a_TNo_sg7gE1yvH",
+      "posterUrl": "https://tvarenasport.mk/wp-content/themes/tvarenasport-mk/assets/channels/arena-m3.png"
+    },
+    {
+      "id": "live-821f06680d4c",
+      "title": "Arryadia (720p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "http://149.100.11.252:8000/play/a065/index.m3u8",
+      "posterUrl": "https://i.imgur.com/XjzK3gZ.png"
+    },
+    {
+      "id": "live-3d1aa68ba853",
+      "title": "AS3 Sport TV (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://streamtv.as3sport.online:3394/hybrid/play.m3u8",
+      "posterUrl": "https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg"
+    },
+    {
+      "id": "live-7be5faf38433",
+      "title": "Astrahan.Ru Sport (720p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/BKaEtqL.png"
+    },
+    {
+      "id": "live-3e0efc2fa73a",
+      "title": "ATG Live (720p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8",
+      "posterUrl": "https://i.imgur.com/bPWFXkL.png"
+    },
+    {
+      "id": "live-21a7974f7680",
+      "title": "Bahrain Sports 1 (720p) [Not 24/7]",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/fBpLsbC.png"
+    },
+    {
+      "id": "live-2c634ea2e6e0",
+      "title": "Bahrain Sports 2 (720p) [Not 24/7]",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/ZkuZmIo.png"
+    },
+    {
+      "id": "live-1a5292a9e83e",
+      "title": "Band Sports (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
+      "posterUrl": "https://i.imgur.com/EuPvzJe.png"
+    },
+    {
+      "id": "live-cb5f1e1b2c21",
+      "title": "beIN Sports (720p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8",
+      "posterUrl": "https://i.imgur.com/RLrMBlm.png"
+    },
+    {
+      "id": "live-119a22546c5c",
+      "title": "beIN Sports English 1 (576p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
+      "posterUrl": "https://i.imgur.com/uqVwDrB.png"
+    },
+    {
+      "id": "live-aca8ead73e19",
+      "title": "beIN Sports English 2 (576p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
+      "posterUrl": "https://i.imgur.com/dWNbCyx.png"
+    },
+    {
+      "id": "live-4e762566cf5f",
+      "title": "beIN Sports English 3 (576p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "http://27.124.71.27/beIN_Sports_3/index.m3u8",
+      "posterUrl": "https://i.imgur.com/7bxQaJI.png"
+    },
+    {
+      "id": "live-6cbb62ac3ee0",
+      "title": "beIN SPORTS XTRA (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+      "posterUrl": "https://i.ibb.co/HT49GPmB/XTRA-2.png"
+    },
+    {
+      "id": "live-6ae7fe147f9e",
+      "title": "beIN SPORTS XTRA en Espanol (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+      "posterUrl": "https://i.imgur.com/V562tpO.png"
+    },
+    {
+      "id": "live-c230347cbf50",
+      "title": "BEK Sports West (720p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/1l3t5jd.png"
+    },
+    {
+      "id": "live-dc0a24f8725b",
+      "title": "Belarus-5 (1080p) [Not 24/7]",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/NJsRFud.png"
+    },
+    {
+      "id": "live-389d09c82e71",
+      "title": "Belarus-5 Internet (1080p) [Not 24/7]",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://edge59.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/NJsRFud.png"
+    },
+    {
+      "id": "live-61e8361f4828",
+      "title": "Bellator MMA",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8",
+      "posterUrl": "https://i.imgur.com/VBKoLHk.png"
+    },
+    {
+      "id": "live-24e7a9a004c2",
+      "title": "Bicolor+ (720p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8",
+      "posterUrl": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_640_360.png"
+    },
+    {
+      "id": "live-8879d8e99241",
+      "title": "Bicolor+ Premium 2 (720p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8",
+      "posterUrl": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194132371/1e57475a9a6b_640_360.png"
+    },
+    {
+      "id": "live-2d8127aad136",
+      "title": "Bicolor+ Premium 3 (720p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8",
+      "posterUrl": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194198636/d91910da3254_640_360.png"
+    },
+    {
+      "id": "live-2e38bf5e6481",
+      "title": "Bicolor+ Premium [Geo-blocked]",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8",
+      "posterUrl": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790183086681/1dff7002a22a_640_360.png"
+    },
+    {
+      "id": "live-d255a36a969f",
+      "title": "Billiard TV (1080p) [Geo-blocked]",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8",
+      "posterUrl": "https://i.imgur.com/BZijfKh.png"
+    },
+    {
+      "id": "live-dd7bd290be41",
+      "title": "Brondby TV",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8",
+      "posterUrl": "https://images.pluto.tv/channels/685029cda1e091e16ff57fc8/colorLogoPNG_1750246109707.png"
+    },
+    {
+      "id": "live-0ac64e1347a2",
+      "title": "Canal Showsport (720p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://livestream.lumpentv.com.ar/hls/lumpen.m3u8",
+      "posterUrl": "https://i.imgur.com/0L9tW3Z.png"
+    },
+    {
+      "id": "live-5ef3a21a4082",
+      "title": "CBC Sport [Geo-blocked]",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/3mEdjuq.png"
+    },
+    {
+      "id": "live-28b86585a451",
+      "title": "CBS Sports Golazo Network (720p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8",
+      "posterUrl": "https://i.imgur.com/eMjutHS.png"
+    },
+    {
+      "id": "live-056592c7786d",
+      "title": "CBS Sports HQ (720p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8",
+      "posterUrl": "https://i.imgur.com/q8BENJg.png"
+    },
+    {
+      "id": "live-62478a5680f8",
+      "title": "CCTV-5+ (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p",
+      "posterUrl": "https://i.imgur.com/OK8mdJV.png"
+    },
+    {
+      "id": "live-fc960b656247",
+      "title": "CCTV-16 HD (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "http://74.91.26.218:82/live/cctv16hd.m3u8",
+      "posterUrl": "https://i.imgur.com/ZzV6JQp.png"
+    },
+    {
+      "id": "live-8dbf1fcb08ca",
+      "title": "CCTV-Billiards (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub",
+      "posterUrl": "https://i.imgur.com/WK3keM9.png"
+    },
+    {
+      "id": "live-0ebc02ab3d53",
+      "title": "CCTV-Golf & Tennis (1080p)",
+      "type": "live",
+      "category": "Sports",
+      "streamUrl": "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "posterUrl": "https://i.imgur.com/iqJJTmH.png"
+    },
+    {
+      "id": "live-bde7cb279204",
+      "title": "ABC News Albania Ⓣ",
+      "type": "live",
+      "category": "Albania",
+      "streamUrl": "https://www.twitch.tv/abcnewsal",
+      "posterUrl": "https://i.imgur.com/aObcudw.png"
+    },
+    {
+      "id": "live-84972ee8c5dc",
+      "title": "AlbKanale Music TV Ⓢ",
+      "type": "live",
+      "category": "Albania",
+      "streamUrl": "https://albportal.net/albkanalemusic.m3u8",
+      "posterUrl": "https://i.imgur.com/JdKxscs.png"
+    },
+    {
+      "id": "live-32f97d2d72bf",
+      "title": "CNA",
+      "type": "live",
+      "category": "Albania",
+      "streamUrl": "https://live1.mediadesk.al/cnatvlive.m3u8",
+      "posterUrl": "https://i.imgur.com/X3ukD5t.png"
+    },
+    {
+      "id": "live-f48f38409df1",
+      "title": "Euronews Albania Ⓨ",
+      "type": "live",
+      "category": "Albania",
+      "streamUrl": "https://www.youtube.com/@EuronewsAlbania/live",
+      "posterUrl": "https://i.imgur.com/Skf6vdi.png"
+    },
+    {
+      "id": "live-c8fc48898cde",
+      "title": "News 24 Ⓢ",
+      "type": "live",
+      "category": "Albania",
+      "streamUrl": "https://tv.balkanweb.com/news24/livestream/playlist.m3u8",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/News_24_%28Albania%29.svg/960px-News_24_%28Albania%29.svg.png"
+    },
+    {
+      "id": "live-8e964aa39322",
+      "title": "Ora News",
+      "type": "live",
+      "category": "Albania",
+      "streamUrl": "https://live1.mediadesk.al/oranews.m3u8",
+      "posterUrl": "https://i.imgur.com/ILZY5bJ.png"
+    },
+    {
+      "id": "live-2a7af85fd2d5",
+      "title": "Syri",
+      "type": "live",
+      "category": "Albania",
+      "streamUrl": "https://stream.syritv.al/live/syritv/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/4zVyj1M.png"
+    },
+    {
+      "id": "live-d8cab3dc4b45",
+      "title": "Top News Ⓣ",
+      "type": "live",
+      "category": "Albania",
+      "streamUrl": "https://www.twitch.tv/topnewsal",
+      "posterUrl": "https://i.imgur.com/tBAXkOW.png"
+    },
+    {
+      "id": "live-6ce92c71a22f",
+      "title": "Tropoja",
+      "type": "live",
+      "category": "Albania",
+      "streamUrl": "https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/D3hNOVS.png"
+    },
+    {
+      "id": "live-84d85db14a79",
+      "title": "TV 7 Albania",
+      "type": "live",
+      "category": "Albania",
+      "streamUrl": "https://rpn3.bozztv.com/albaniatv/Med7-TV7Tirana/index.m3u8",
+      "posterUrl": "https://i.imgur.com/k9WqPLZ.png"
+    },
+    {
+      "id": "live-2c739480f7fa",
+      "title": "Vizion Plus",
+      "type": "live",
+      "category": "Albania",
+      "streamUrl": "https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Vizion_Plus.svg/500px-Vizion_Plus.svg.png"
+    },
+    {
+      "id": "live-6dcaf442192c",
+      "title": "Andorra TV",
+      "type": "live",
+      "category": "Andorra",
+      "streamUrl": "https://livesg1.rtva.hiway.media/11a6d6f4-ee13-47c7-9c27-7313cf5424e2/manifest.m3u8",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Logo_Andorra_Televisi%C3%B3.png"
+    },
+    {
+      "id": "live-492723c4134f",
+      "title": "TN Todo Noticias Ⓨ",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://www.youtube.com/c/todonoticias/live",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/TN_todo_noticias_logo.svg/250px-TN_todo_noticias_logo.svg.png"
+    },
+    {
+      "id": "live-c54bda642f7e",
+      "title": "Encuentro Ⓨ Ⓖ",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://www.youtube.com/user/encuentro/live",
+      "posterUrl": "https://i.imgur.com/IyP2UIx.png"
+    },
+    {
+      "id": "live-ac2178d0953a",
+      "title": "Pakapaka Ⓨ Ⓖ",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://www.youtube.com/user/CanalPakapaka/live",
+      "posterUrl": "https://i.imgur.com/Q4zaCuM.png"
+    },
+    {
+      "id": "live-44b234543fb9",
+      "title": "Televisión Pública Ⓨ",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://www.youtube.com/user/TVPublicaArgentina/live",
+      "posterUrl": "https://i.imgur.com/4hYYpiu.png"
+    },
+    {
+      "id": "live-7ecfd14bf844",
+      "title": "Canal 26",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8",
+      "posterUrl": "https://i.imgur.com/5pAaVih.png"
+    },
+    {
+      "id": "live-4c88f698f3d3",
+      "title": "Crónica TV Ⓨ",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://www.youtube.com/c/cronicatv/live",
+      "posterUrl": "https://i.imgur.com/k2Ku8Ib.png"
+    },
+    {
+      "id": "live-664dbc5806d3",
+      "title": "Argentina 12 Ⓨ",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://www.youtube.com/c/IPNoticiasEnVivo/live",
+      "posterUrl": "https://i.imgur.com/atGKPhi.png"
+    },
+    {
+      "id": "live-392301a0d79f",
+      "title": "El Destape Ⓨ",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://www.youtube.com/c/eldestapetv/live",
+      "posterUrl": "https://yt3.ggpht.com/a-/AAuE7mAuXDwiY8UPwtAHrGXTXkAxBjdRqws2MJIN2A=s900-mo-c-c0xffffffff-rj-k-no"
+    },
+    {
+      "id": "live-cc06ae2449b6",
+      "title": "C5N Ⓨ",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://www.youtube.com/c/c5n/live",
+      "posterUrl": "https://i.imgur.com/E3pamA5.png"
+    },
+    {
+      "id": "live-34cbd3ac1860",
+      "title": "LN+ Ⓨ",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://www.youtube.com/c/LaNacionMas/live",
+      "posterUrl": "https://i.imgur.com/vJYzGt1.png"
+    },
+    {
+      "id": "live-93d7b43ec147",
+      "title": "+Perfil",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8",
+      "posterUrl": "https://i.imgur.com/3wZdPwN.png"
+    },
+    {
+      "id": "live-81b1987860af",
+      "title": "Telemax",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8",
+      "posterUrl": "https://i.imgur.com/gfX0hdB.png"
+    },
+    {
+      "id": "live-11cb07441d87",
+      "title": "Net TV",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/EWmshtx.png"
+    },
+    {
+      "id": "live-110853849d30",
+      "title": "Barricada TV",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://www.youtube.com/channel/UC6YundoLrEuBJaPp_oEPWaA/live",
+      "posterUrl": "https://www.barricadatv.org/?p=23082"
+    },
+    {
+      "id": "live-ccbd4a003bf7",
+      "title": "Urbana Tevé",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://www.youtube.com/channel/UCTnbbQUGmWEKeCq9wWoyN0g/live",
+      "posterUrl": "https://yt3.ggpht.com/ytc/AKedOLQLeFMWMeoumi-o24ohLPXSEdNL5-oJ9W5oP5KnnA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "live-f02467dcea59",
+      "title": "Comarca TV",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://www.youtube.com/c/ComarcaTV/live",
+      "posterUrl": "http://directostv.teleame.com/wp-content/uploads/2020/10/Comarca-TV-en-vivo-Online.png"
+    },
+    {
+      "id": "live-80efe2afe3d2",
+      "title": "El Trece",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://livetrx01.vodgc.net/eltrecetv/index.m3u8",
+      "posterUrl": "https://i.imgur.com/ZK7AQFg.png"
+    },
+    {
+      "id": "live-9def838c8eae",
+      "title": "Telefe",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8",
+      "posterUrl": "https://i.imgur.com/wrZfMXn.png"
+    },
+    {
+      "id": "live-a328e404e02f",
+      "title": "América",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8",
+      "posterUrl": "https://i.imgur.com/Jt7dOQm.png"
+    },
+    {
+      "id": "live-4a0abad6e39d",
+      "title": "A24 Ⓨ",
+      "type": "live",
+      "category": "Argentina",
+      "streamUrl": "https://www.youtube.com/c/A24com/live",
+      "posterUrl": "https://i.imgur.com/OdhF7ym.png"
+    },
+    {
+      "id": "live-3dd72b9b2c39",
+      "title": "Armenia 1",
+      "type": "live",
+      "category": "Armenia",
+      "streamUrl": "https://ifl01eu-new.bozztv.com/am1abr/index.m3u8",
+      "posterUrl": "https://i.imgur.com/HIwJ4lc.png"
+    },
+    {
+      "id": "live-4099082d2d28",
+      "title": "Kentron TV Ⓢ",
+      "type": "live",
+      "category": "Armenia",
+      "streamUrl": "http://stream.mcquack.net/39/index.m3u8",
+      "posterUrl": "https://i.imgur.com/eCaxBFn.png"
+    },
+    {
+      "id": "live-dd52907ab952",
+      "title": "Armenia TV Ⓢ",
+      "type": "live",
+      "category": "Armenia",
+      "streamUrl": "http://stream.mcquack.net/175/index.m3u8",
+      "posterUrl": "https://i.imgur.com/UnoI5uM.png"
+    },
+    {
+      "id": "live-f8d8900b8dd2",
+      "title": "10 HD",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://i.mjh.nz/.r/10-nsw.m3u8",
+      "posterUrl": "https://i.imgur.com/ZjKvXPn.png"
+    },
+    {
+      "id": "live-1ed4ec0e65c4",
+      "title": "ABC",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://c.mjh.nz/abc-nsw.m3u8",
+      "posterUrl": "https://i.imgur.com/5CVl5EF.png"
+    },
+    {
+      "id": "live-510369c9d7e0",
+      "title": "SBS Ⓖ",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://i.mjh.nz/.r/sbs-sbst.m3u8",
+      "posterUrl": "https://i.imgur.com/GBl1ynA.png"
+    },
+    {
+      "id": "live-b785bfbb403c",
+      "title": "Seven",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://i.mjh.nz/.r/seven-syd.m3u8",
+      "posterUrl": "https://i.imgur.com/6zwKJaa.png"
+    },
+    {
+      "id": "live-a0dc6f504db9",
+      "title": "Nine",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://i.mjh.nz/.r/channel-9-nsw.m3u8",
+      "posterUrl": "https://i.imgur.com/SMXwfr5.png"
+    },
+    {
+      "id": "live-f52d3d8be50a",
+      "title": "10 Peach",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://i.mjh.nz/.r/10peach-nsw.m3u8",
+      "posterUrl": "https://i.imgur.com/NlZLut8.png"
+    },
+    {
+      "id": "live-3abb5a9b3597",
+      "title": "10 Bold",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8",
+      "posterUrl": "https://i.imgur.com/2cq3fY1.png"
+    },
+    {
+      "id": "live-fd75bb1239b0",
+      "title": "10 Shake",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://i.mjh.nz/.r/10shake-nsw.m3u8",
+      "posterUrl": "https://i.imgur.com/OXtIkOn.png"
+    },
+    {
+      "id": "live-cc54319c86f3",
+      "title": "TVSN",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://tvsnhlslivetest.akamaized.net/hls/live/2034711/EXPO-MSL4/master.m3u8",
+      "posterUrl": "https://i.imgur.com/p3QCBOo.png"
+    },
+    {
+      "id": "live-ff6a5e33464b",
+      "title": "ABC Kids",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://c.mjh.nz/abc-kids.m3u8",
+      "posterUrl": "https://i.imgur.com/GWDRR1t.png"
+    },
+    {
+      "id": "live-9c371292eb14",
+      "title": "ABC Me",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://c.mjh.nz/abc-me.m3u8",
+      "posterUrl": "https://i.imgur.com/gBh54wY.png"
+    },
+    {
+      "id": "live-0cc60be7dc54",
+      "title": "ABC News",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://c.mjh.nz/abc-news.m3u8",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/d/df/ABC_News_Channel.svg/500px-ABC_News_Channel.svg.png"
+    },
+    {
+      "id": "live-c348407fbbde",
+      "title": "SBS Viceland Ⓖ",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://i.mjh.nz/.r/sbs-2syd.m3u8",
+      "posterUrl": "https://i.imgur.com/WMKCkD0.png"
+    },
+    {
+      "id": "live-9fb5777f7246",
+      "title": "SBS World Movies Ⓖ",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://i.mjh.nz/.r/sbs-4syd.m3u8",
+      "posterUrl": "https://i.imgur.com/V6hhtCx.png"
+    },
+    {
+      "id": "live-42d5c0a74e8b",
+      "title": "SBS Food Ⓖ",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://i.mjh.nz/.r/sbs-3syd.m3u8",
+      "posterUrl": "https://i.imgur.com/qN9p4h0.png"
+    },
+    {
+      "id": "live-a9ed893975be",
+      "title": "NITV Ⓖ",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://i.mjh.nz/.r/sbs-5nsw.m3u8",
+      "posterUrl": "https://i.imgur.com/YR7sXaN.png"
+    },
+    {
+      "id": "live-ae2722a949d0",
+      "title": "7two",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://i.mjh.nz/.r/7two-syd.m3u8",
+      "posterUrl": "https://i.imgur.com/6pyIg02.png"
+    },
+    {
+      "id": "live-ad328261bdd4",
+      "title": "7mate",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://i.mjh.nz/.r/7mate-syd.m3u8",
+      "posterUrl": "https://i.imgur.com/zpr12HP.png"
+    },
+    {
+      "id": "live-7eefe5a647e3",
+      "title": "7flix",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://i.mjh.nz/.r/7flix-syd.m3u8",
+      "posterUrl": "https://i.imgur.com/6iIYCyC.png"
+    },
+    {
+      "id": "live-8f2651c85a39",
+      "title": "Racing.com",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://racingvic-i.akamaized.net/hls/live/598695/racingvic/1500.m3u8",
+      "posterUrl": "https://i.imgur.com/pma0OCf.png"
+    },
+    {
+      "id": "live-23ca61a36816",
+      "title": "9Gem Ⓖ",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://i.mjh.nz/.r/gem-nsw.m3u8",
+      "posterUrl": "https://i.imgur.com/sWmE1kq.png"
+    },
+    {
+      "id": "live-c922bc143754",
+      "title": "9Go! Ⓖ",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://i.mjh.nz/.r/go-nsw.m3u8",
+      "posterUrl": "https://i.imgur.com/1CFGu5O.png"
+    },
+    {
+      "id": "live-2a42ef8695af",
+      "title": "9Life Ⓖ",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://i.mjh.nz/.r/life-nsw.m3u8",
+      "posterUrl": "https://i.imgur.com/ZCUiqlL.png"
+    },
+    {
+      "id": "live-c964f1376d2c",
+      "title": "9Rush Ⓖ",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://i.mjh.nz/.r/rush-nsw.m3u8",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/c/c2/Logo_of_9RUSH.png"
+    },
+    {
+      "id": "live-48ac88a5122b",
+      "title": "C31 Melbourne",
+      "type": "live",
+      "category": "Australia",
+      "streamUrl": "https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8",
+      "posterUrl": "https://i.imgur.com/dXwkFei.png"
+    },
+    {
+      "id": "live-76d6bb643f73",
+      "title": "ORF III Ⓖ",
+      "type": "live",
+      "category": "Austria",
+      "streamUrl": "https://orf3.mdn.ors.at/orf/orf3/qxa/manifest.m3u8",
+      "posterUrl": "https://i.imgur.com/6BuiUE7.png"
+    },
+    {
+      "id": "live-dd03db82f68e",
+      "title": "Servus TV Ⓖ",
+      "type": "live",
+      "category": "Austria",
+      "streamUrl": "https://rbmn-live.akamaized.net/hls/live/2002825/geoSTVATweb/master.m3u8",
+      "posterUrl": "https://i.imgur.com/zDWhSxq.png"
+    },
+    {
+      "id": "live-ca9dc0e08433",
+      "title": "oe24",
+      "type": "live",
+      "category": "Austria",
+      "streamUrl": "https://oe24.mdn.ors.at/live/eds/oe24tv_hd/hls_nodrm/oe24tv_hd-nodrm.m3u8",
+      "posterUrl": "https://i.imgur.com/8UTkcPn.png"
+    },
+    {
+      "id": "live-edd2f318430a",
+      "title": "W24",
+      "type": "live",
+      "category": "Austria",
+      "streamUrl": "https://ms01.w24.at/W24/smil:liveevent.smil/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/PGb4wYw.png"
+    },
+    {
+      "id": "live-9ceb1dbb6cd3",
+      "title": "RTV",
+      "type": "live",
+      "category": "Austria",
+      "streamUrl": "http://iptv.rtv-ooe.at/stream.m3u8",
+      "posterUrl": "https://i.imgur.com/oD7GQxT.png"
+    },
+    {
+      "id": "live-8b72b0cd8fa4",
+      "title": "Tirol TV Ⓖ",
+      "type": "live",
+      "category": "Austria",
+      "streamUrl": "https://streaming14.huberwebmedia.at/LiveApp/streams/livestream.m3u8",
+      "posterUrl": "https://i.imgur.com/1E7Nflo.jpg"
+    },
+    {
+      "id": "live-2ab607b06334",
+      "title": "R9",
+      "type": "live",
+      "category": "Austria",
+      "streamUrl": "https://ms01.w24.at/R9/smil:liveeventR9.smil/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/2fxVYsL.jpg"
+    },
+    {
+      "id": "live-4d1a8e7b0e56",
+      "title": "AzStarTV",
+      "type": "live",
+      "category": "Azerbaijan",
+      "streamUrl": "http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8",
+      "posterUrl": "https://i.imgur.com/di3XX5L.png"
+    },
+    {
+      "id": "live-09cbd8340efc",
+      "title": "AZTV Ⓢ",
+      "type": "live",
+      "category": "Azerbaijan",
+      "streamUrl": "https://str.yodacdn.net/azertv/index.m3u8",
+      "posterUrl": "https://i.imgur.com/snBMMeH.png"
+    },
+    {
+      "id": "live-3bc8ca980f68",
+      "title": "Baku TV",
+      "type": "live",
+      "category": "Azerbaijan",
+      "streamUrl": "https://rtmp.baku.tv/hls/bakutv.m3u8",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Baku_TV_%282018%29.png/500px-Baku_TV_%282018%29.png"
+    },
+    {
+      "id": "live-bf7bfb4c3be7",
+      "title": "Kanal S",
+      "type": "live",
+      "category": "Azerbaijan",
+      "streamUrl": "https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8",
+      "posterUrl": "https://i.imgur.com/W0JBoSQ.png"
+    },
+    {
+      "id": "live-3b8bf8c84a1c",
+      "title": "Mədəniyyət TV Ⓢ",
+      "type": "live",
+      "category": "Azerbaijan",
+      "streamUrl": "https://str.yodacdn.net/medeniyyettele/index.m3u8",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/M%C9%99d%C9%99niyy%C9%99t_TV_logo.png"
+    },
+    {
+      "id": "live-2f126678779a",
+      "title": "Muz TV Ⓨ",
+      "type": "live",
+      "category": "Azerbaijan",
+      "streamUrl": "https://www.youtube.com/channel/UCgHYcHd2SuX0ees5q0OWicQ/live",
+      "posterUrl": "https://i.imgur.com/CjySP1V.png"
+    },
+    {
+      "id": "live-c1d8429fe4a6",
+      "title": "Real TV Ⓨ",
+      "type": "live",
+      "category": "Azerbaijan",
+      "streamUrl": "https://www.youtube.com/channel/UCjpoTfA8TXO6QfAWiAB67eA/live",
+      "posterUrl": "https://i.imgur.com/e2KFL0R.png"
+    },
+    {
+      "id": "live-9a69573833be",
+      "title": "MTV Azerbaijan Ⓢ Ⓨ",
+      "type": "live",
+      "category": "Azerbaijan",
+      "streamUrl": "https://www.youtube.com/@MTVAzerbaijan/live",
+      "posterUrl": "https://i.imgur.com/lSBMeBU.png"
+    },
+    {
+      "id": "live-f472098d39ba",
+      "title": "Первый Информацыйнный",
+      "type": "live",
+      "category": "Belarus",
+      "streamUrl": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8",
+      "posterUrl": "https://smotret.tv/images/pervyj-informacionnyj.webp"
+    },
+    {
+      "id": "live-89b3814d6484",
+      "title": "Беларусь 3",
+      "type": "live",
+      "category": "Belarus",
+      "streamUrl": "https://edge55.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Belarus_3_logo.svg/960px-Belarus_3_logo.svg.png"
+    },
+    {
+      "id": "live-7c6999291716",
+      "title": "ОНТ Ⓢ",
+      "type": "live",
+      "category": "Belarus",
+      "streamUrl": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:ont.smil/playlist.m3u8",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%9E%D0%9D%D0%A2%C2%BB.svg/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%9E%D0%9D%D0%A2%C2%BB.svg.png"
+    },
+    {
+      "id": "live-2c78a978d534",
+      "title": "Беларусь 5",
+      "type": "live",
+      "category": "Belarus",
+      "streamUrl": "https://edge55.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Belarus_5_logo.svg/960px-Belarus_5_logo.svg.png"
+    },
+    {
+      "id": "live-e7e44a92b664",
+      "title": "СТВ",
+      "type": "live",
+      "category": "Belarus",
+      "streamUrl": "https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg/500px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg.png"
+    },
+    {
+      "id": "vod-7fe815f153eb",
+      "title": "Young Buffalo Bill",
+      "type": "vod",
+      "category": "Classic Movies",
+      "streamUrl": "https://archive.org/download/YoungBuffaloBill/YoungBuffaloBill.mp4",
+      "posterUrl": "https://archive.org/services/img/YoungBuffaloBill"
+    },
+    {
+      "id": "vod-cc243fdafe40",
+      "title": "A Gentleman of Paris",
+      "type": "vod",
+      "category": "Classic Movies",
+      "streamUrl": "https://archive.org/download/a-gentleman-of-paris_1927/a-gentleman-of-paris_1927.mp4",
+      "posterUrl": "https://archive.org/services/img/a-gentleman-of-paris_1927"
+    },
+    {
+      "id": "vod-f29052a9d301",
+      "title": "A Notorious Affair",
+      "type": "vod",
+      "category": "Classic Movies",
+      "streamUrl": "https://archive.org/download/a-notorious-affair_1930/a-notorious-affair_1930.mp4",
+      "posterUrl": "https://archive.org/services/img/a-notorious-affair_1930"
+    },
+    {
+      "id": "vod-359dd060a418",
+      "title": "La sombra de una duda",
+      "type": "vod",
+      "category": "Classic Movies",
+      "streamUrl": "https://archive.org/download/1053496969777/1053496969777.mp4",
+      "posterUrl": "https://archive.org/services/img/1053496969777"
+    },
+    {
+      "id": "vod-1739a065d105",
+      "title": "Gomer Pyle usmc 16mm S01EP25 Credits Viacom low toned 1965/1976",
+      "type": "vod",
+      "category": "Classic Series",
+      "streamUrl": "https://archive.org/download/20240808043736/20240808043736.mp4",
+      "posterUrl": "https://archive.org/services/img/20240808043736"
+    },
+    {
+      "id": "vod-1a0f79eeb589",
+      "title": "26 Men - Dead Man in Tucson",
+      "type": "vod",
+      "category": "Classic Series",
+      "streamUrl": "https://archive.org/download/26Men-DeadManInTucson/26Men-DeadManInTucson.mp4",
+      "posterUrl": "https://archive.org/services/img/26Men-DeadManInTucson"
+    },
+    {
+      "id": "vod-ba785f7a058e",
+      "title": "Eren Did Nothing \"Wrong\" | Attack on Titan",
+      "type": "vod",
+      "category": "Classic Series",
+      "streamUrl": "https://archive.org/download/received_1006961954076017/received_1006961954076017.mp4",
+      "posterUrl": "https://archive.org/services/img/received_1006961954076017"
+    }
+  ]
+}
