@@ -1,0 +1,36 @@
+name: Update Stream Catalog
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Generate streams.json
+        run: python build_catalog.py
+
+      - name: Commit and push streams.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add streams.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update streams.json catalog"
+            git push
+          else
+            echo "No catalog changes to commit."
+          fi
