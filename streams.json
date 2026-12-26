@@ -3779,12 +3779,12 @@
       "license": "Playlist / Provider Terms",
       "source": "News",
       "posterUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/3CatInfo_logo.svg/960px-3CatInfo_logo.svg.png",
-      "streamUrl": "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
+      "streamUrl": "https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8",
       "sources": [
         {
           "source": "News",
           "license": "Playlist / Provider Terms",
-          "streamUrl": "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
+          "streamUrl": "https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8",
           "format": "hls"
         }
       ]
@@ -5990,13 +5990,13 @@
       "license": "Playlist / Provider Terms",
       "source": "Documentary",
       "posterUrl": "https://i.imgur.com/pX4U9OG.png",
-      "streamUrl": "http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8",
+      "streamUrl": "http://194.213.121.1:4321/udp/228.0.0.226:1234",
       "sources": [
         {
           "source": "Documentary",
           "license": "Playlist / Provider Terms",
-          "streamUrl": "http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8",
-          "format": "hls"
+          "streamUrl": "http://194.213.121.1:4321/udp/228.0.0.226:1234",
+          "format": "stream"
         }
       ]
     },
@@ -6862,8 +6862,8 @@
       ]
     },
     {
-      "id": "live-1b94171b0ebe",
-      "title": "Ayaz TV",
+      "id": "live-a9fcd03acea6",
+      "title": "Ayaz TV (1080p)",
       "type": "live",
       "category": "Canada",
       "year": null,
@@ -6872,12 +6872,12 @@
       "license": "Playlist / Provider Terms",
       "source": "Canada",
       "posterUrl": "https://www.ayaztv.com/storage/assets/site_logo.png",
-      "streamUrl": "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8",
+      "streamUrl": "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8",
       "sources": [
         {
           "source": "Canada",
           "license": "Playlist / Provider Terms",
-          "streamUrl": "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8",
+          "streamUrl": "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8",
           "format": "hls"
         }
       ]
@@ -9959,12 +9959,12 @@
       "license": "Playlist / Provider Terms",
       "source": "Mexico",
       "posterUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
-      "streamUrl": "http://190.93.224.42/COMEDY-CENTRAL/index.m3u8",
+      "streamUrl": "http://38.250.174.39:8199/play/a01d/index.m3u8",
       "sources": [
         {
           "source": "Mexico",
           "license": "Playlist / Provider Terms",
-          "streamUrl": "http://190.93.224.42/COMEDY-CENTRAL/index.m3u8",
+          "streamUrl": "http://38.250.174.39:8199/play/a01d/index.m3u8",
           "format": "hls"
         }
       ]
@@ -12842,12 +12842,12 @@
       "license": "Playlist / Provider Terms",
       "source": "Colombia",
       "posterUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png",
-      "streamUrl": "http://138.121.15.230:9002/A&E/index.m3u8",
+      "streamUrl": "http://38.250.174.39:8199/play/a012/index.m3u8",
       "sources": [
         {
           "source": "Colombia",
           "license": "Playlist / Provider Terms",
-          "streamUrl": "http://138.121.15.230:9002/A&E/index.m3u8",
+          "streamUrl": "http://38.250.174.39:8199/play/a012/index.m3u8",
           "format": "hls"
         }
       ]
@@ -12947,12 +12947,12 @@
       "license": "Playlist / Provider Terms",
       "source": "Colombia",
       "posterUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
-      "streamUrl": "http://181.78.8.199:8000/play/a0cu/index.m3u8",
+      "streamUrl": "http://38.250.174.39:8199/play/a03e/index.m3u8",
       "sources": [
         {
           "source": "Colombia",
           "license": "Playlist / Provider Terms",
-          "streamUrl": "http://181.78.8.199:8000/play/a0cu/index.m3u8",
+          "streamUrl": "http://38.250.174.39:8199/play/a03e/index.m3u8",
           "format": "hls"
         }
       ]
@@ -13850,12 +13850,12 @@
       "license": "Playlist / Provider Terms",
       "source": "Peru",
       "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Am%C3%A9rica_HD.svg/960px-Am%C3%A9rica_HD.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-      "streamUrl": "http://190.93.224.42/AMERICA-TV/index.m3u8",
+      "streamUrl": "http://38.250.174.39:8199/play/a017/index.m3u8",
       "sources": [
         {
           "source": "Peru",
           "license": "Playlist / Provider Terms",
-          "streamUrl": "http://190.93.224.42/AMERICA-TV/index.m3u8",
+          "streamUrl": "http://38.250.174.39:8199/play/a017/index.m3u8",
           "format": "hls"
         }
       ]
@@ -14039,12 +14039,12 @@
       "license": "Playlist / Provider Terms",
       "source": "Peru",
       "posterUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/ATV_Peru_2025.svg/1920px-ATV_Peru_2025.svg.png",
-      "streamUrl": "http://190.93.224.42/ATV/index.m3u8",
+      "streamUrl": "http://38.250.174.39:8199/play/a03x/index.m3u8",
       "sources": [
         {
           "source": "Peru",
           "license": "Playlist / Provider Terms",
-          "streamUrl": "http://190.93.224.42/ATV/index.m3u8",
+          "streamUrl": "http://38.250.174.39:8199/play/a03x/index.m3u8",
           "format": "hls"
         }
       ]
@@ -17746,8 +17746,8 @@
       ]
     },
     {
-      "id": "live-e95c157dd9de",
-      "title": "Comedy Central (Italy) (720p)",
+      "id": "live-bc0be028e169",
+      "title": "Club TV (Italy) (576p)",
       "type": "live",
       "category": "Italy",
       "year": null,
@@ -17755,13 +17755,13 @@
       "tmdbId": "",
       "license": "Playlist / Provider Terms",
       "source": "Italy",
-      "posterUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
-      "streamUrl": "http://team-tv.co:81/comedy/index.m3u8",
+      "posterUrl": "",
+      "streamUrl": "https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8",
       "sources": [
         {
           "source": "Italy",
           "license": "Playlist / Provider Terms",
-          "streamUrl": "http://team-tv.co:81/comedy/index.m3u8",
+          "streamUrl": "https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8",
           "format": "hls"
         }
       ]
@@ -18397,8 +18397,8 @@
       ]
     },
     {
-      "id": "live-c5bb4751bd53",
-      "title": "AMC Living",
+      "id": "live-1b2605421ae5",
+      "title": "AMC Living (1080p)",
       "type": "live",
       "category": "Spain",
       "year": null,
@@ -19594,8 +19594,8 @@
       ]
     },
     {
-      "id": "live-cae76db704b2",
-      "title": "BabyTV Netherlands",
+      "id": "live-fa05b3cfff5a",
+      "title": "BabyTV Netherlands (480p)",
       "type": "live",
       "category": "Netherlands",
       "year": null,
@@ -25411,8 +25411,8 @@
       ]
     },
     {
-      "id": "live-7fbc351c9005",
-      "title": "FILMBOX+ Comedy",
+      "id": "live-eb054af69924",
+      "title": "FILMBOX+ Comedy (576p)",
       "type": "live",
       "category": "Poland",
       "year": null,
@@ -25831,8 +25831,8 @@
       ]
     },
     {
-      "id": "live-b86cfe7e3161",
-      "title": "Ardeal TV",
+      "id": "live-b0c0f127023f",
+      "title": "Ardeal TV (1080p)",
       "type": "live",
       "category": "Romania",
       "year": null,
@@ -27301,8 +27301,8 @@
       ]
     },
     {
-      "id": "live-75b4bdef3d26",
-      "title": "BabyTV Turkiye [Geo-blocked]",
+      "id": "live-1c8b390e7c98",
+      "title": "BabyTV Turkiye (1080p)",
       "type": "live",
       "category": "Turkey",
       "year": null,
@@ -27311,12 +27311,12 @@
       "license": "Playlist / Provider Terms",
       "source": "Turkey",
       "posterUrl": "https://i.imgur.com/4BDJ5FT.png",
-      "streamUrl": "https://saran-live.ercdn.net/babytv/index.m3u8",
+      "streamUrl": "http://edge02.cdn.omxx.net/live/tr/tr/unit/baby_tv/index.m3u8",
       "sources": [
         {
           "source": "Turkey",
           "license": "Playlist / Provider Terms",
-          "streamUrl": "https://saran-live.ercdn.net/babytv/index.m3u8",
+          "streamUrl": "http://edge02.cdn.omxx.net/live/tr/tr/unit/baby_tv/index.m3u8",
           "format": "hls"
         }
       ]
@@ -28529,12 +28529,12 @@
       "license": "Playlist / Provider Terms",
       "source": "Ukraine",
       "posterUrl": "https://i.imgur.com/4m6ZnU3.png",
-      "streamUrl": "http://138.201.201.47//playlist.php?id=avtoradio_fm",
+      "streamUrl": "http://138.201.201.47/playlist.php?id=avtoradio_fm",
       "sources": [
         {
           "source": "Ukraine",
           "license": "Playlist / Provider Terms",
-          "streamUrl": "http://138.201.201.47//playlist.php?id=avtoradio_fm",
+          "streamUrl": "http://138.201.201.47/playlist.php?id=avtoradio_fm",
           "format": "stream"
         }
       ]
@@ -33239,12 +33239,12 @@
       "license": "Playlist / Provider Terms",
       "source": "Saudi Arabia",
       "posterUrl": "https://i.imgur.com/WcRlHQm.png",
-      "streamUrl": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8",
+      "streamUrl": "https://m3u8-byte.alwaysdata.net/live/4.m3u8",
       "sources": [
         {
           "source": "Saudi Arabia",
           "license": "Playlist / Provider Terms",
-          "streamUrl": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8",
+          "streamUrl": "https://m3u8-byte.alwaysdata.net/live/4.m3u8",
           "format": "hls"
         }
       ]
@@ -33344,12 +33344,12 @@
       "license": "Playlist / Provider Terms",
       "source": "Saudi Arabia",
       "posterUrl": "https://i.imgur.com/GRQTndk.png",
-      "streamUrl": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8",
+      "streamUrl": "https://m3u8-byte.alwaysdata.net/live/2.m3u8",
       "sources": [
         {
           "source": "Saudi Arabia",
           "license": "Playlist / Provider Terms",
-          "streamUrl": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8",
+          "streamUrl": "https://m3u8-byte.alwaysdata.net/live/2.m3u8",
           "format": "hls"
         }
       ]
@@ -33596,12 +33596,12 @@
       "license": "Playlist / Provider Terms",
       "source": "Saudi Arabia",
       "posterUrl": "https://aloula.faulio.com/storage/mediagallery/14/da/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png",
-      "streamUrl": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8",
+      "streamUrl": "https://m3u8-byte.alwaysdata.net/live/13.m3u8",
       "sources": [
         {
           "source": "Saudi Arabia",
           "license": "Playlist / Provider Terms",
-          "streamUrl": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8",
+          "streamUrl": "https://m3u8-byte.alwaysdata.net/live/13.m3u8",
           "format": "hls"
         }
       ]
@@ -39676,6 +39676,342 @@
       ]
     },
     {
+      "id": "vod-120ee4f82222",
+      "title": "Hum Jo Keh Na Paaye 2005 Dv Drip X 264 AAC 3 Wanxsz",
+      "type": "vod",
+      "category": "Classic Movies",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/hum-jo-keh-na-paaye-2005-dv-drip-x-264-aac-3-wanxsz",
+      "streamUrl": "https://archive.org/download/hum-jo-keh-na-paaye-2005-dv-drip-x-264-aac-3-wanxsz/Hum%20Jo%20Keh%20Na%20Paaye%202005%20DvDrip%20X264%20AAC%203%20Wanxsz.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/hum-jo-keh-na-paaye-2005-dv-drip-x-264-aac-3-wanxsz/Hum%20Jo%20Keh%20Na%20Paaye%202005%20DvDrip%20X264%20AAC%203%20Wanxsz.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-b4a035b76b0e",
+      "title": "Hum Ho Gaye Aapke 2001 Dv Drip X 264 AAC 3 Zansxw",
+      "type": "vod",
+      "category": "Classic Movies",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/hum-ho-gaye-aapke-2001-dv-drip-x-264-aac-3-zansxw",
+      "streamUrl": "https://archive.org/download/hum-ho-gaye-aapke-2001-dv-drip-x-264-aac-3-zansxw/Hum%20Ho%20Gaye%20Aapke%202001%20DvDrip%20X264%20AAC%203%20Zansxw.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/hum-ho-gaye-aapke-2001-dv-drip-x-264-aac-3-zansxw/Hum%20Ho%20Gaye%20Aapke%202001%20DvDrip%20X264%20AAC%203%20Zansxw.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-d3dd43a9fba7",
+      "title": "Iqraar 2006 Dv Drip X 264 AAC 3 Wanxsz",
+      "type": "vod",
+      "category": "Classic Movies",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/iqraar-2006-dv-drip-x-264-aac-3-wanxsz",
+      "streamUrl": "https://archive.org/download/iqraar-2006-dv-drip-x-264-aac-3-wanxsz/Iqraar%202006%20DvDrip%20X%20264%20AAC%203%20Wanxsz.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/iqraar-2006-dv-drip-x-264-aac-3-wanxsz/Iqraar%202006%20DvDrip%20X%20264%20AAC%203%20Wanxsz.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-6b3b51404298",
+      "title": "Akele Hum Akele Tum 1995 Dv Drip X 264 AAC 3 Zanxsw",
+      "type": "vod",
+      "category": "Classic Movies",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/akele-hum-akele-tum-1995-dv-drip-x-264-aac-3-zanxsw",
+      "streamUrl": "https://archive.org/download/akele-hum-akele-tum-1995-dv-drip-x-264-aac-3-zanxsw/Akele%20Hum%20Akele%20Tum%201995%20DvDrip%20X264%20AAC%203%20Zanxsw.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/akele-hum-akele-tum-1995-dv-drip-x-264-aac-3-zanxsw/Akele%20Hum%20Akele%20Tum%201995%20DvDrip%20X264%20AAC%203%20Zanxsw.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-9af53959b33d",
+      "title": "Ankhon Mein Tum Ho 1997 Dv Drip X 264 AAC 3 Xenzks",
+      "type": "vod",
+      "category": "Classic Movies",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/ankhon-mein-tum-ho-1997-dv-drip-x-264-aac-3-xenzks",
+      "streamUrl": "https://archive.org/download/ankhon-mein-tum-ho-1997-dv-drip-x-264-aac-3-xenzks/amt%201997%20DvDrip%20X264%20AAC%203%20Xenzks.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/ankhon-mein-tum-ho-1997-dv-drip-x-264-aac-3-xenzks/amt%201997%20DvDrip%20X264%20AAC%203%20Xenzks.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-5616cdad065b",
+      "title": "Meenaxi 2004 Dv Drip X 264 AAC 3 Wanxsz",
+      "type": "vod",
+      "category": "Classic Movies",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/meenaxi-2004-dv-drip-x-264-aac-3-wanxsz",
+      "streamUrl": "https://archive.org/download/meenaxi-2004-dv-drip-x-264-aac-3-wanxsz/Meenaxi%202004%20DvDrip%20X%20264%20AAC%203%20Wanxsz.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/meenaxi-2004-dv-drip-x-264-aac-3-wanxsz/Meenaxi%202004%20DvDrip%20X%20264%20AAC%203%20Wanxsz.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-4ef06880ccce",
+      "title": "Megha 1996 Dv Drip X 264 AAC 3 Wanxsz",
+      "type": "vod",
+      "category": "Classic Movies",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/megha-1996-dv-drip-x-264-aac-3-wanxsz",
+      "streamUrl": "https://archive.org/download/megha-1996-dv-drip-x-264-aac-3-wanxsz/Megha%201996%20DvDrip%20X%20264%20AAC%203%20Wanxsz.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/megha-1996-dv-drip-x-264-aac-3-wanxsz/Megha%201996%20DvDrip%20X%20264%20AAC%203%20Wanxsz.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-5d4c3aac04ac",
+      "title": "Manorama 2007 Xvi Drip Mp 3 DDR",
+      "type": "vod",
+      "category": "Classic Movies",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/manorama-2007-xvi-drip-mp-3-ddr",
+      "streamUrl": "https://archive.org/download/manorama-2007-xvi-drip-mp-3-ddr/Manorama%202007%20XviDrip%20Mp3%20DDR.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/manorama-2007-xvi-drip-mp-3-ddr/Manorama%202007%20XviDrip%20Mp3%20DDR.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-8d3821d01187",
+      "title": "Murder 2004 XviDrip Mp3 DDR",
+      "type": "vod",
+      "category": "Classic Movies",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/murder-2004-dv-drip-x-264-aac-3-wanxsz",
+      "streamUrl": "https://archive.org/download/murder-2004-dv-drip-x-264-aac-3-wanxsz/Murder%202004%20DvDrip%20X%20264%20AAC%203%20Wanxsz.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/murder-2004-dv-drip-x-264-aac-3-wanxsz/Murder%202004%20DvDrip%20X%20264%20AAC%203%20Wanxsz.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-90eb1ca1c757",
+      "title": "Parampara 1992 Dv Drip X 264 AAC 3 Wanxsz",
+      "type": "vod",
+      "category": "Classic Movies",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/parampara-1992-dv-drip-x-264-aac-3-wanxsz",
+      "streamUrl": "https://archive.org/download/parampara-1992-dv-drip-x-264-aac-3-wanxsz/Parampara%201992%20DvDrip%20X%20264%20AAC%203%20Wanxsz.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/parampara-1992-dv-drip-x-264-aac-3-wanxsz/Parampara%201992%20DvDrip%20X%20264%20AAC%203%20Wanxsz.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-25059f6d5919",
+      "title": "Siskiyaan 2005 Dv Drip X 264 AAC 3 Wanxsz",
+      "type": "vod",
+      "category": "Classic Movies",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/siskiyaan-2005-dv-drip-x-264-aac-3-wanxsz",
+      "streamUrl": "https://archive.org/download/siskiyaan-2005-dv-drip-x-264-aac-3-wanxsz/Siskiyaan%202005%20DvDrip%20X264%20AAC%203%20Wanxsz.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/siskiyaan-2005-dv-drip-x-264-aac-3-wanxsz/Siskiyaan%202005%20DvDrip%20X264%20AAC%203%20Wanxsz.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-5e6f492c6021",
+      "title": "Sssshhh 2003 Dv Drip X 264 AAC 3 Wansxz",
+      "type": "vod",
+      "category": "Classic Movies",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/sssshhh-2003-dv-drip-x-264-aac-3-wansxz",
+      "streamUrl": "https://archive.org/download/sssshhh-2003-dv-drip-x-264-aac-3-wansxz/Sssshhh%202003%20DvDrip%20X%20264%20AAC%203%20Wansxz.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/sssshhh-2003-dv-drip-x-264-aac-3-wansxz/Sssshhh%202003%20DvDrip%20X%20264%20AAC%203%20Wansxz.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-bb7436b6665b",
+      "title": "Vijeta 1996 Dv Drip X 264 AAC 3 Wanxsz",
+      "type": "vod",
+      "category": "Classic Movies",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/vijeta-1996-dv-drip-x-264-aac-3-wanxsz",
+      "streamUrl": "https://archive.org/download/vijeta-1996-dv-drip-x-264-aac-3-wanxsz/Vijeta%201996%20DvDrip%20X%20264%20AAC%203%20Wanxsz.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/vijeta-1996-dv-drip-x-264-aac-3-wanxsz/Vijeta%201996%20DvDrip%20X%20264%20AAC%203%20Wanxsz.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-08574b74a739",
+      "title": "Wajahh 2004 Dv Drip X 264 AAC 3 Wanxsz",
+      "type": "vod",
+      "category": "Classic Movies",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/wajahh-2004-dv-drip-x-264-aac-3-wanxsz",
+      "streamUrl": "https://archive.org/download/wajahh-2004-dv-drip-x-264-aac-3-wanxsz/Wajahh%202004%20DvDrip%20X%20264%20AAC%203%20Wanxsz.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/wajahh-2004-dv-drip-x-264-aac-3-wanxsz/Wajahh%202004%20DvDrip%20X%20264%20AAC%203%20Wanxsz.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-ef37c883b327",
+      "title": "Dev 2004 Dv Drip X 264 AAC 3 Wanxsz",
+      "type": "vod",
+      "category": "Classic Movies",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/dev-2004-dv-drip-x-264-aac-3-wanxsz",
+      "streamUrl": "https://archive.org/download/dev-2004-dv-drip-x-264-aac-3-wanxsz/Dev%202004%20DvDrip%20X%20264%20AAC%203%20Wanxsz.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/dev-2004-dv-drip-x-264-aac-3-wanxsz/Dev%202004%20DvDrip%20X%20264%20AAC%203%20Wanxsz.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-54367e25ca98",
+      "title": "Dil Ne Jise Apna Kahaa 2004 Dv Drip X 264 AAC 3 Wanxsz",
+      "type": "vod",
+      "category": "Classic Movies",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/dil-ne-jise-apna-kahaa-2004-dv-drip-x-264-aac-3-wanxsz",
+      "streamUrl": "https://archive.org/download/dil-ne-jise-apna-kahaa-2004-dv-drip-x-264-aac-3-wanxsz/Dil%20Ne%20Jise%20Apna%20Kahaa%202004%20DvDrip%20X264%20AAC%203%20Wanxsz.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/dil-ne-jise-apna-kahaa-2004-dv-drip-x-264-aac-3-wanxsz/Dil%20Ne%20Jise%20Apna%20Kahaa%202004%20DvDrip%20X264%20AAC%203%20Wanxsz.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
       "id": "vod-d7b15bd7f9bb",
       "title": "111 Girls (2013)",
       "type": "vod",
@@ -40915,342 +41251,6 @@
       ]
     },
     {
-      "id": "vod-b24d8ad553cf",
-      "title": "La cicatriz",
-      "type": "vod",
-      "category": "Classic Movies",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/1353462844158",
-      "streamUrl": "https://archive.org/download/1353462844158/1353462844158.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/1353462844158/1353462844158.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-8c61c8f3d7c4",
-      "title": "THE BIJOU GOES TO WAR (special double feature)",
-      "type": "vod",
-      "category": "Classic Movies",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/THEBIJOUGOESTOWARspecialDoubleFeature",
-      "streamUrl": "https://archive.org/download/THEBIJOUGOESTOWARspecialDoubleFeature/THE%20BIJOU%20GOES%20TO%20WAR%20%28special%20double%20feature%29.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/THEBIJOUGOESTOWARspecialDoubleFeature/THE%20BIJOU%20GOES%20TO%20WAR%20%28special%20double%20feature%29.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-7d2da38a7427",
-      "title": "THE EYES HAVE IT ( 1928) Ben Turpin",
-      "type": "vod",
-      "category": "Classic Movies",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/THEEYESHAVEIT1928BenTurpin",
-      "streamUrl": "https://archive.org/download/THEEYESHAVEIT1928BenTurpin/THE%20EYES%20HAVE%20IT%20%281928%29%20--%20Ben%20Turpin.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/THEEYESHAVEIT1928BenTurpin/THE%20EYES%20HAVE%20IT%20%281928%29%20--%20Ben%20Turpin.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-cc4f5ae6940a",
-      "title": "THE PERILS OF PAULINE ( 1914) Ch. 4 Pearl White",
-      "type": "vod",
-      "category": "Classic Movies",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/THEPERILSOFPAULINE1914Ch.4PearlWhite",
-      "streamUrl": "https://archive.org/download/THEPERILSOFPAULINE1914Ch.4PearlWhite/THE%20PERILS%20OF%20PAULINE%20%281914%29%20-%20ch.4%20Pearl%20White.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/THEPERILSOFPAULINE1914Ch.4PearlWhite/THE%20PERILS%20OF%20PAULINE%20%281914%29%20-%20ch.4%20Pearl%20White.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-59cbfd0bc11c",
-      "title": "L'île Mysterieuse - 05 - Le Drapeau Noir",
-      "type": "vod",
-      "category": "Classic Movies",
-      "year": 1973,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/05-lile-mysterieuse-le-drapeau-noir",
-      "streamUrl": "https://archive.org/download/05-lile-mysterieuse-le-drapeau-noir/05%20L%27%C3%AEle%20mysterieuse%20Le%20drapeau%20noir.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/05-lile-mysterieuse-le-drapeau-noir/05%20L%27%C3%AEle%20mysterieuse%20Le%20drapeau%20noir.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-0a42f4e1e2bf",
-      "title": "Thursday's Child",
-      "type": "vod",
-      "category": "Classic Movies",
-      "year": 1943,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/ThursdayChild",
-      "streamUrl": "https://archive.org/download/ThursdayChild/ThursdaysChild1943.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/ThursdayChild/ThursdaysChild1943.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-416899dcbbf1",
-      "title": "Tiger Bay",
-      "type": "vod",
-      "category": "Classic Movies",
-      "year": 1959,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/TigerBay542268",
-      "streamUrl": "https://archive.org/download/TigerBay542268/Tiger_Bay_1959.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/TigerBay542268/Tiger_Bay_1959.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-ef97a6329be4",
-      "title": "The Triumph of Sherlock Holmes",
-      "type": "vod",
-      "category": "Classic Movies",
-      "year": 1935,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/The_Triumph_of_Sherlock_Holmes",
-      "streamUrl": "https://archive.org/download/The_Triumph_of_Sherlock_Holmes/The_Triumph_of_Sherlock_Holmes.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/The_Triumph_of_Sherlock_Holmes/The_Triumph_of_Sherlock_Holmes.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-0921514a3277",
-      "title": "Things To Come",
-      "type": "vod",
-      "category": "Classic Movies",
-      "year": 1936,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/ThingsToCome_835",
-      "streamUrl": "https://archive.org/download/ThingsToCome_835/ThingsToComePresentedByMoviePowder.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/ThingsToCome_835/ThingsToComePresentedByMoviePowder.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-076a3125a438",
-      "title": "Tormented",
-      "type": "vod",
-      "category": "Classic Movies",
-      "year": 1960,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/Tormented_861",
-      "streamUrl": "https://archive.org/download/Tormented_861/MoviePowderPresentsTormented.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/Tormented_861/MoviePowderPresentsTormented.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-668a9996ffe8",
-      "title": "Torture Ship",
-      "type": "vod",
-      "category": "Classic Movies",
-      "year": 1939,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/TortureShip",
-      "streamUrl": "https://archive.org/download/TortureShip/TortureShip.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/TortureShip/TortureShip.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-26fa48f932b5",
-      "title": "Trapeze Stripper",
-      "type": "vod",
-      "category": "Classic Movies",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/TrapezeStripper",
-      "streamUrl": "https://archive.org/download/TrapezeStripper/TrapezeDisrobingAct_512kb.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/TrapezeStripper/TrapezeDisrobingAct_512kb.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-5bbd007a16d6",
-      "title": "Toughi - The Pigeon (1971)",
-      "type": "vod",
-      "category": "Classic Movies",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/Toughi-ThePigeon1971",
-      "streamUrl": "https://archive.org/download/Toughi-ThePigeon1971/Toghi_512kb.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/Toughi-ThePigeon1971/Toghi_512kb.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-53ab8b6fc493",
-      "title": "The Frozen North",
-      "type": "vod",
-      "category": "Classic Movies",
-      "year": 1922,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/The_Frozen_North",
-      "streamUrl": "https://archive.org/download/The_Frozen_North/The_Frozen_North_512kb.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/The_Frozen_North/The_Frozen_North_512kb.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-108cffa2d674",
-      "title": "2021-8-27-tmp0x-541986524940",
-      "type": "vod",
-      "category": "Classic Movies",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/2021-8-27-tmp0x-541986524940",
-      "streamUrl": "https://archive.org/download/2021-8-27-tmp0x-541986524940/13B.Fear.Has.a.New.Address.2009.1080p.AMZN.WEB-DL.DDP5.1.HEVC-TombDoc.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/2021-8-27-tmp0x-541986524940/13B.Fear.Has.a.New.Address.2009.1080p.AMZN.WEB-DL.DDP5.1.HEVC-TombDoc.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-036e82314ffd",
-      "title": "Diary Of A Sergeant (1945)",
-      "type": "vod",
-      "category": "Classic Movies",
-      "year": 1945,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/misc-1129-diary-of-a-sergeant-1945",
-      "streamUrl": "https://archive.org/download/misc-1129-diary-of-a-sergeant-1945/Misc%201129%20-%20Diary%20Of%20A%20Sergeant%20%281945%29.ia.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/misc-1129-diary-of-a-sergeant-1945/Misc%201129%20-%20Diary%20Of%20A%20Sergeant%20%281945%29.ia.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
       "id": "vod-e8e6478c4ff0",
       "title": "Error de archivo",
       "type": "vod",
@@ -42112,27 +42112,6 @@
       ]
     },
     {
-      "id": "vod-d792f11bec95",
-      "title": "2023 07 21 205309726",
-      "type": "vod",
-      "category": "Documentaries",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/2023-07-21-205309726",
-      "streamUrl": "https://archive.org/download/2023-07-21-205309726/2023-07-21-205309726.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/2023-07-21-205309726/2023-07-21-205309726.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
       "id": "vod-be933c2e2feb",
       "title": "Drupal 7 UMN Usability Study Videos",
       "type": "vod",
@@ -42149,6 +42128,27 @@
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
           "streamUrl": "https://archive.org/download/Drupal7UmnUsabilityStudyVideos/Disk3_clip1.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-d792f11bec95",
+      "title": "2023 07 21 205309726",
+      "type": "vod",
+      "category": "Documentaries",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/2023-07-21-205309726",
+      "streamUrl": "https://archive.org/download/2023-07-21-205309726/2023-07-21-205309726.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/2023-07-21-205309726/2023-07-21-205309726.mp4",
           "format": "mp4"
         }
       ]
@@ -42217,27 +42217,6 @@
       ]
     },
     {
-      "id": "vod-46a56b55bba8",
-      "title": "2023-06-25 æææ¥æªæ¡",
-      "type": "vod",
-      "category": "Documentaries",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/2023-06-25_20230630",
-      "streamUrl": "https://archive.org/download/2023-06-25_20230630/%E6%98%9F%E6%9C%9F%E6%97%A5%E6%AA%94%E6%A1%88%202023-06-25%20%E3%80%8C%E7%8F%8A%E3%80%8D%E6%98%8E%E6%B0%B4%E7%A7%80.ia.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/2023-06-25_20230630/%E6%98%9F%E6%9C%9F%E6%97%A5%E6%AA%94%E6%A1%88%202023-06-25%20%E3%80%8C%E7%8F%8A%E3%80%8D%E6%98%8E%E6%B0%B4%E7%A7%80.ia.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
       "id": "vod-9d1f9a8f7e01",
       "title": "14088844 1920 1080 30fps",
       "type": "vod",
@@ -42254,6 +42233,27 @@
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
           "streamUrl": "https://archive.org/download/14088844-1920-1080-30fps/14088844_1920_1080_30fps.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-46a56b55bba8",
+      "title": "2023-06-25 æææ¥æªæ¡",
+      "type": "vod",
+      "category": "Documentaries",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/2023-06-25_20230630",
+      "streamUrl": "https://archive.org/download/2023-06-25_20230630/%E6%98%9F%E6%9C%9F%E6%97%A5%E6%AA%94%E6%A1%88%202023-06-25%20%E3%80%8C%E7%8F%8A%E3%80%8D%E6%98%8E%E6%B0%B4%E7%A7%80.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/2023-06-25_20230630/%E6%98%9F%E6%9C%9F%E6%97%A5%E6%AA%94%E6%A1%88%202023-06-25%20%E3%80%8C%E7%8F%8A%E3%80%8D%E6%98%8E%E6%B0%B4%E7%A7%80.ia.mp4",
           "format": "mp4"
         }
       ]
@@ -42637,29 +42637,8 @@
       ]
     },
     {
-      "id": "vod-4eb86741f4a4",
-      "title": "Episode 7: Star Trek: The Next Generation",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1990,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/10000000-291738034686202-440893506924314624-n",
-      "streamUrl": "https://archive.org/download/10000000-291738034686202-440893506924314624-n/10000000_291738034686202_440893506924314624_n.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/10000000-291738034686202-440893506924314624-n/10000000_291738034686202_440893506924314624_n.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-0bddb9355619",
-      "title": "06. T 5 ( 5)",
+      "id": "vod-8ab547e9870e",
+      "title": "Trailer of the fourth collection of xxxHolic (2006-2008 anime television series)",
       "type": "vod",
       "category": "Classic Series",
       "year": null,
@@ -42667,160 +42646,34 @@
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/06.-t-5-5",
-      "streamUrl": "https://archive.org/download/06.-t-5-5/06.%20T5%20%285%29.mp4",
+      "posterUrl": "https://archive.org/services/img/733d40496e76616c696428290a417070",
+      "streamUrl": "https://archive.org/download/733d40496e76616c696428290a417070/Holic%204th%20collection%20preview.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/06.-t-5-5/06.%20T5%20%285%29.mp4",
+          "streamUrl": "https://archive.org/download/733d40496e76616c696428290a417070/Holic%204th%20collection%20preview.mp4",
           "format": "mp4"
         }
       ]
     },
     {
-      "id": "vod-836701685126",
-      "title": "Going Home to Gospel w/ Patti LaBelle - Patti LaBelle",
+      "id": "vod-d55dee834b78",
+      "title": "''I Remember Mama'' - T.R.'s Glasses",
       "type": "vod",
       "category": "Classic Series",
-      "year": 1991,
+      "year": 1956,
       "imdbId": "",
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/patti-la-belle",
-      "streamUrl": "https://archive.org/download/patti-la-belle/Patti%20LaBelle.ia.mp4",
+      "posterUrl": "https://archive.org/services/img/iRememberMama-T.r.sGlasses",
+      "streamUrl": "https://archive.org/download/iRememberMama-T.r.sGlasses/Mama-TRsGlasses1956.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/patti-la-belle/Patti%20LaBelle.ia.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-47590ea9f75f",
-      "title": "06. T 1 ( 1)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/06.-t-1-1",
-      "streamUrl": "https://archive.org/download/06.-t-1-1/06.%20T1%20%281%29.ia.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/06.-t-1-1/06.%20T1%20%281%29.ia.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-176aebf0edac",
-      "title": "06. T 2 ( 3)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/06.-t-2-3",
-      "streamUrl": "https://archive.org/download/06.-t-2-3/06.%20T2%20%283%29.ia.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/06.-t-2-3/06.%20T2%20%283%29.ia.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-27fbe18afa29",
-      "title": "06. T 4 ( 13)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/06.-t-4-13",
-      "streamUrl": "https://archive.org/download/06.-t-4-13/06.%20T4%20%2813%29.ia.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/06.-t-4-13/06.%20T4%20%2813%29.ia.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-7af825ddd9b4",
-      "title": "06. T 4 ( 7)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/06.-t-4-7",
-      "streamUrl": "https://archive.org/download/06.-t-4-7/06.%20T4%20%287%29.ia.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/06.-t-4-7/06.%20T4%20%287%29.ia.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-4dac6089fdfb",
-      "title": "06. T 5 ( 2)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/06.-t-5-2",
-      "streamUrl": "https://archive.org/download/06.-t-5-2/06.%20T5%20%282%29.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/06.-t-5-2/06.%20T5%20%282%29.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-7605098a073f",
-      "title": "Aktenzeichen XY ungelöst Folge 159 bis 181",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1983,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/174-aktenzeichen-xy-12-04-1985",
-      "streamUrl": "https://archive.org/download/174-aktenzeichen-xy-12-04-1985/159%20-%20Aktenzeichen%20XY%20vom%207%2010%201983.ia.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/174-aktenzeichen-xy-12-04-1985/159%20-%20Aktenzeichen%20XY%20vom%207%2010%201983.ia.mp4",
+          "streamUrl": "https://archive.org/download/iRememberMama-T.r.sGlasses/Mama-TRsGlasses1956.mp4",
           "format": "mp4"
         }
       ]
@@ -42847,134 +42700,8 @@
       ]
     },
     {
-      "id": "vod-c50d253afcbf",
-      "title": "Pee-Wee's Playhouse - Playhouse for Sale - Ending",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1990,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/pee-wees-playhouse-playhouse-for-sale-ending-reupload",
-      "streamUrl": "https://archive.org/download/pee-wees-playhouse-playhouse-for-sale-ending-reupload/Pee%20Wee%27s%20Playhouse%20Playhouse%20For%20Sale%20Ending%20%28Reupload%29.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/pee-wees-playhouse-playhouse-for-sale-ending-reupload/Pee%20Wee%27s%20Playhouse%20Playhouse%20For%20Sale%20Ending%20%28Reupload%29.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-88c2215c215f",
-      "title": "My Cousin Rachel (1983 03 14 BBC, UK, Pt 2 4 .. 44.06m)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1983,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/my-cousin-rachel-1983-03-14-bbc-uk-pt-2-4-..-44.06m",
-      "streamUrl": "https://archive.org/download/my-cousin-rachel-1983-03-14-bbc-uk-pt-2-4-..-44.06m/My%20Cousin%20Rachel%20%281983-03-14%20BBC%2C%20UK%2C%20Pt%202-4%20..%2044.06m%29.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/my-cousin-rachel-1983-03-14-bbc-uk-pt-2-4-..-44.06m/My%20Cousin%20Rachel%20%281983-03-14%20BBC%2C%20UK%2C%20Pt%202-4%20..%2044.06m%29.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-95059e537a4d",
-      "title": "1951 Episode of ''The Alan Young Show''",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1951,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/1951EpisodeOftheAlanYoungShow",
-      "streamUrl": "https://archive.org/download/1951EpisodeOftheAlanYoungShow/AlanYoungShow1951.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/1951EpisodeOftheAlanYoungShow/AlanYoungShow1951.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-4864136253a0",
-      "title": "Moone Boy - S02E04 - Handball Duel",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 2014,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/moone-boy-s02E04-handball-duel",
-      "streamUrl": "https://archive.org/download/moone-boy-s02E04-handball-duel/Moone%20Boy%20-%20S02E04%20-%20Handball%20Duel.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/moone-boy-s02E04-handball-duel/Moone%20Boy%20-%20S02E04%20-%20Handball%20Duel.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-c9993023645f",
-      "title": "NBC-TV 4, Premiere of Stingray Pilot Series Promo (Sunday Night Movie) July 14, 1985",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 2021,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/nbc-tv-premiere-of-stingray-1985",
-      "streamUrl": "https://archive.org/download/nbc-tv-premiere-of-stingray-1985/NBC-TV%20PREMIERE%20OF%20STINGRAY%201985.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/nbc-tv-premiere-of-stingray-1985/NBC-TV%20PREMIERE%20OF%20STINGRAY%201985.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-15391df8011b",
-      "title": "The Horror of Babylon Plays Project Kat: Paper Lily Prologue",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 2022,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/2022-07-29-21-24-31",
-      "streamUrl": "https://archive.org/download/2022-07-29-21-24-31/2022-07-29%2021-24-31.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/2022-07-29-21-24-31/2022-07-29%2021-24-31.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-8f53bb39d68d",
-      "title": "Oprah Winfrey (May 16, 1997)",
+      "id": "vod-cf27563f0ff3",
+      "title": "EastEnders (1987 Episode)",
       "type": "vod",
       "category": "Classic Series",
       "year": 2019,
@@ -42982,272 +42709,41 @@
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/oprahwinfreymay161997",
-      "streamUrl": "https://archive.org/download/oprahwinfreymay161997/Oprah-Winfrey-_May-16_-1997_.mp4",
+      "posterUrl": "https://archive.org/services/img/EastEnders1987Episode",
+      "streamUrl": "https://archive.org/download/EastEnders1987Episode/EastEnders-_1987-episode_.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/oprahwinfreymay161997/Oprah-Winfrey-_May-16_-1997_.mp4",
+          "streamUrl": "https://archive.org/download/EastEnders1987Episode/EastEnders-_1987-episode_.mp4",
           "format": "mp4"
         }
       ]
     },
     {
-      "id": "vod-86d973f05ef3",
-      "title": "Oprah Winfrey- August 10, 1999 (most)",
+      "id": "vod-35f0ba445514",
+      "title": "WMAQ Channel 5 Second City Television Lust For Paint ( Complete Broadcast, 8 20 1978) 📺",
       "type": "vod",
       "category": "Classic Series",
-      "year": 2024,
+      "year": 1978,
       "imdbId": "",
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/oprah-august-10-1999-most",
-      "streamUrl": "https://archive.org/download/oprah-august-10-1999-most/Oprah-%20August%2010%2C%201999%20%28most%29.mp4",
+      "posterUrl": "https://archive.org/services/img/WMAQChannel5SecondCityTelevisionLustForPaintCompleteBroadcast8201978",
+      "streamUrl": "https://archive.org/download/WMAQChannel5SecondCityTelevisionLustForPaintCompleteBroadcast8201978/WMAQ%20Channel%205%20-%20Second%20City%20Television%20-%20Lust%20for%20Paint%20%28Complete%20Broadcast%2C%208%2020%201978%29%20%F0%9F%93%BA.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/oprah-august-10-1999-most/Oprah-%20August%2010%2C%201999%20%28most%29.mp4",
+          "streamUrl": "https://archive.org/download/WMAQChannel5SecondCityTelevisionLustForPaintCompleteBroadcast8201978/WMAQ%20Channel%205%20-%20Second%20City%20Television%20-%20Lust%20for%20Paint%20%28Complete%20Broadcast%2C%208%2020%201978%29%20%F0%9F%93%BA.mp4",
           "format": "mp4"
         }
       ]
     },
     {
-      "id": "vod-b2ea41623e3a",
-      "title": "1967 Dogde Dart TV commercial ad & Pam Austin clips",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/1967DogdeDartTvCommercialPamAustinClips",
-      "streamUrl": "https://archive.org/download/1967DogdeDartTvCommercialPamAustinClips/Dodgedart.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/1967DogdeDartTvCommercialPamAustinClips/Dodgedart.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-385c76cfe4ca",
-      "title": "(1972) Mireille Mathieu Kessel Buntes",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/1972MireilleMathieuKesselBuntes",
-      "streamUrl": "https://archive.org/download/1972MireilleMathieuKesselBuntes/1972_Mireille_Mathieu_Kessel_Buntes.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/1972MireilleMathieuKesselBuntes/1972_Mireille_Mathieu_Kessel_Buntes.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-ee74fef28617",
-      "title": "1959 Classic Television Commercial for ''Brownie Starflash Camera''",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1959,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/1959ClassicTelevisionCommercialForbrownieStarflashCamera",
-      "streamUrl": "https://archive.org/download/1959ClassicTelevisionCommercialForbrownieStarflashCamera/Kodak1959.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/1959ClassicTelevisionCommercialForbrownieStarflashCamera/Kodak1959.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-a9a3f0e061ed",
-      "title": "1989 A Year With Andy Rooney - Andy Rooney",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1989,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/1989-a-year-with-andy-rooney-1989",
-      "streamUrl": "https://archive.org/download/1989-a-year-with-andy-rooney-1989/1989%20A%20Year%20with%20Andy%20Rooney%20-%201989.ia.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/1989-a-year-with-andy-rooney-1989/1989%20A%20Year%20with%20Andy%20Rooney%20-%201989.ia.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-06b2b1ae06b9",
-      "title": "1986. В поисках капитана Гранта (серия 3)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 2024,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/1986.-3",
-      "streamUrl": "https://archive.org/download/1986.-3/1986.%20%D0%92%20%D0%BF%D0%BE%D0%B8%D1%81%D0%BA%D0%B0%D1%85%20%D0%BA%D0%B0%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%B0%20%D0%93%D1%80%D0%B0%D0%BD%D1%82%D0%B0%20%28%D1%81%D0%B5%D1%80%D0%B8%D1%8F%203%29.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/1986.-3/1986.%20%D0%92%20%D0%BF%D0%BE%D0%B8%D1%81%D0%BA%D0%B0%D1%85%20%D0%BA%D0%B0%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%B0%20%D0%93%D1%80%D0%B0%D0%BD%D1%82%D0%B0%20%28%D1%81%D0%B5%D1%80%D0%B8%D1%8F%203%29.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-542769fc67c9",
-      "title": "WLS Channel 7 Oak Park All American ( 1976)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1976,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/WLSChannel7OakParkAllAmerican1976",
-      "streamUrl": "https://archive.org/download/WLSChannel7OakParkAllAmerican1976/WLS%20Channel%207%20-%20Oak%20Park%20All%20American%20%281976%29.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/WLSChannel7OakParkAllAmerican1976/WLS%20Channel%207%20-%20Oak%20Park%20All%20American%20%281976%29.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-4880a3496416",
-      "title": "WMAQ Channel 5 The Toni Tennille Show Peaches And Herb ( Complete Broadcast, 12241980)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1980,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/WMAQChannel5TheToniTennilleShowPeachesAndHerbCompleteBroadcast12241980",
-      "streamUrl": "https://archive.org/download/WMAQChannel5TheToniTennilleShowPeachesAndHerbCompleteBroadcast12241980/WMAQ%20Channel%205%20-%20The%20Toni%20Tennille%20Show%20-%20Peaches%20and%20Herb%20%28Complete%20Broadcast%2C%2012241980%29.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/WMAQChannel5TheToniTennilleShowPeachesAndHerbCompleteBroadcast12241980/WMAQ%20Channel%205%20-%20The%20Toni%20Tennille%20Show%20-%20Peaches%20and%20Herb%20%28Complete%20Broadcast%2C%2012241980%29.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-3471df17919e",
-      "title": "55 01 09 The Jack Benny Program S 05e 08 Burglar Tries To Break Into The Vault",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1955,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/550109TheJackBennyProgramS05e08BurglarTriesToBreakIntoTheVault",
-      "streamUrl": "https://archive.org/download/550109TheJackBennyProgramS05e08BurglarTriesToBreakIntoTheVault/55-01-09%20%20The%20Jack%20Benny%20Program%20%20s05e08%20%20Burglar%20Tries%20To%20Break%20Into%20The%20Vault.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/550109TheJackBennyProgramS05e08BurglarTriesToBreakIntoTheVault/55-01-09%20%20The%20Jack%20Benny%20Program%20%20s05e08%20%20Burglar%20Tries%20To%20Break%20Into%20The%20Vault.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-eb0d74210376",
-      "title": "56 01 15 The Jack Benny Program S 06e 09 Don Invites Gang To Dinner",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1956,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/560115TheJackBennyProgramS06e09DonInvitesGangToDinner",
-      "streamUrl": "https://archive.org/download/560115TheJackBennyProgramS06e09DonInvitesGangToDinner/56-01-15%20%20The%20Jack%20Benny%20Program%20%20s06e09%20%20Don%20Invites%20Gang%20To%20Dinner.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/560115TheJackBennyProgramS06e09DonInvitesGangToDinner/56-01-15%20%20The%20Jack%20Benny%20Program%20%20s06e09%20%20Don%20Invites%20Gang%20To%20Dinner.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-20048b6f97f0",
-      "title": "04. The Basement: Tue 8th Sept 1998 Episode (Thurs 3rd Sept 1998) - short TV Clip",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/4-the-basement-tues-8th-sept-1998-episode-thurs-3rd-sept-1998",
-      "streamUrl": "https://archive.org/download/4-the-basement-tues-8th-sept-1998-episode-thurs-3rd-sept-1998/4_The%20Basement%20Tues%208th%20Sept%201998%20Episode%20%28Thurs%203rd%20Sept%201998%29.ia.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/4-the-basement-tues-8th-sept-1998-episode-thurs-3rd-sept-1998/4_The%20Basement%20Tues%208th%20Sept%201998%20Episode%20%28Thurs%203rd%20Sept%201998%29.ia.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-4ddc7d847312",
-      "title": "40 Minutes: Raging Belles (1989)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/40-minutes-raging-belles-1989",
-      "streamUrl": "https://archive.org/download/40-minutes-raging-belles-1989/40%20Minutes-%20Raging%20Belles%20%281989%29.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/40-minutes-raging-belles-1989/40%20Minutes-%20Raging%20Belles%20%281989%29.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-3844d7e69d3d",
-      "title": "American Playhouse (S6E6, Eleanor In Her Own Words)",
+      "id": "vod-98fae60b289b",
+      "title": "Midnight Special (February 6, 1981)",
       "type": "vod",
       "category": "Classic Series",
       "year": 2023,
@@ -43255,41 +42751,83 @@
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/american-playhouse-s-6e-6-eleanor-in-her-own-words-1",
-      "streamUrl": "https://archive.org/download/american-playhouse-s-6e-6-eleanor-in-her-own-words-1/American%20Playhouse%20%28S6e6%2C%20Eleanor%20In%20Her%20Own%20Words%29-1.mp4",
+      "posterUrl": "https://archive.org/services/img/midnight-special-february-6-1981",
+      "streamUrl": "https://archive.org/download/midnight-special-february-6-1981/Midnight%20Special%20%28February%206%2C%201981%29.ia.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/american-playhouse-s-6e-6-eleanor-in-her-own-words-1/American%20Playhouse%20%28S6e6%2C%20Eleanor%20In%20Her%20Own%20Words%29-1.mp4",
+          "streamUrl": "https://archive.org/download/midnight-special-february-6-1981/Midnight%20Special%20%28February%206%2C%201981%29.ia.mp4",
           "format": "mp4"
         }
       ]
     },
     {
-      "id": "vod-ff99cca85508",
-      "title": "America's Funniest People - Arleen Sorkin, Dave Coulier",
+      "id": "vod-aaf68bea4d45",
+      "title": "Minder (1980) SE2 - EP1 National Pelmet",
       "type": "vod",
       "category": "Classic Series",
-      "year": 1990,
+      "year": 1980,
       "imdbId": "",
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/americas-funniest-people-balancing-acts-1990",
-      "streamUrl": "https://archive.org/download/americas-funniest-people-balancing-acts-1990/Americas%20Funniest%20People%20-%20Balancing%20Acts%20-%201990.ia.mp4",
+      "posterUrl": "https://archive.org/services/img/minder-1980-se-2-ep-1-national-pelmet",
+      "streamUrl": "https://archive.org/download/minder-1980-se-2-ep-1-national-pelmet/Minder%20%281980%29%20SE2%20-%20EP1%20National%20Pelmet.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/americas-funniest-people-balancing-acts-1990/Americas%20Funniest%20People%20-%20Balancing%20Acts%20-%201990.ia.mp4",
+          "streamUrl": "https://archive.org/download/minder-1980-se-2-ep-1-national-pelmet/Minder%20%281980%29%20SE2%20-%20EP1%20National%20Pelmet.mp4",
           "format": "mp4"
         }
       ]
     },
     {
-      "id": "vod-e98861dfd02b",
-      "title": "The Horror of Babylon Plays Amnesia: The Dark Descent - Part 5",
+      "id": "vod-348b427d4ab9",
+      "title": "Minder (1980) SE2 - EP2 Whose Wife Is It Anyway",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1980,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/minder-1980-se-2-ep-2-whose-wife-is-it-anyway",
+      "streamUrl": "https://archive.org/download/minder-1980-se-2-ep-2-whose-wife-is-it-anyway/Minder%20%281980%29%20SE2%20-%20EP2%20Whose%20Wife%20Is%20It%20Anyway.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/minder-1980-se-2-ep-2-whose-wife-is-it-anyway/Minder%20%281980%29%20SE2%20-%20EP2%20Whose%20Wife%20Is%20It%20Anyway.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-5b8b5a7a2583",
+      "title": "Minder (1994) SE10 - EP3 All Things Brighton Beautiful",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1994,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/minder-1994-se-10-ep-3-all-things-brighton-beautiful",
+      "streamUrl": "https://archive.org/download/minder-1994-se-10-ep-3-all-things-brighton-beautiful/Minder%20%281994%29%20SE10%20-%20EP3%20All%20Things%20Brighton%20Beautiful.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/minder-1994-se-10-ep-3-all-things-brighton-beautiful/Minder%20%281994%29%20SE10%20-%20EP3%20All%20Things%20Brighton%20Beautiful.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-62de87935716",
+      "title": "Minder 80s TV ( 1980) SE 2 EP 11 All About Scoring, Init",
       "type": "vod",
       "category": "Classic Series",
       "year": null,
@@ -43297,20 +42835,251 @@
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/amnesia-the-dark-descent-part-5",
-      "streamUrl": "https://archive.org/download/amnesia-the-dark-descent-part-5/Amnesia%20%20The%20Dark%20Descent%20-%20Part%205.ia.mp4",
+      "posterUrl": "https://archive.org/services/img/minder-80s-tv-1980-se-2-ep-11-all-about-scoring-init",
+      "streamUrl": "https://archive.org/download/minder-80s-tv-1980-se-2-ep-11-all-about-scoring-init/Minder%2080s%20TV%20%281980%29%20SE2%20EP11%20-%20All%20About%20Scoring%2C%20init_.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/amnesia-the-dark-descent-part-5/Amnesia%20%20The%20Dark%20Descent%20-%20Part%205.ia.mp4",
+          "streamUrl": "https://archive.org/download/minder-80s-tv-1980-se-2-ep-11-all-about-scoring-init/Minder%2080s%20TV%20%281980%29%20SE2%20EP11%20-%20All%20About%20Scoring%2C%20init_.mp4",
           "format": "mp4"
         }
       ]
     },
     {
-      "id": "vod-40c36a3338d5",
-      "title": "The Amazing Live Sea-Monkeys - 08: Scout’s Honor",
+      "id": "vod-531773f22ea7",
+      "title": "Minder (1989) SE7 - EP3 Fatal Impression",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1989,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/minder-1989-se-7-ep-3-fatal-impression",
+      "streamUrl": "https://archive.org/download/minder-1989-se-7-ep-3-fatal-impression/Minder%20%281989%29%20SE7%20-%20EP3%20Fatal%20Impression.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/minder-1989-se-7-ep-3-fatal-impression/Minder%20%281989%29%20SE7%20-%20EP3%20Fatal%20Impression.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-cab722944fe1",
+      "title": "Minder (1991) SE8 - EP1 The Loneliness Of The Long Distance Entrepreneur",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1991,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/minder-1991-se-8-ep-1-the-loneliness-of-the-long-distance-entrepreneur",
+      "streamUrl": "https://archive.org/download/minder-1991-se-8-ep-1-the-loneliness-of-the-long-distance-entrepreneur/Minder%20%281991%29%20SE8%20-%20EP1%20The%20Loneliness%20of%20the%20Long%20Distance%20Entrepreneur.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/minder-1991-se-8-ep-1-the-loneliness-of-the-long-distance-entrepreneur/Minder%20%281991%29%20SE8%20-%20EP1%20The%20Loneliness%20of%20the%20Long%20Distance%20Entrepreneur.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-60bcb6edb2b1",
+      "title": "Minder (1991) SE8 - EP12 The Coach That Came In From The Cold",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1991,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/minder-1991-se-8-ep-12-the-coach-that-came-in-from-the-cold",
+      "streamUrl": "https://archive.org/download/minder-1991-se-8-ep-12-the-coach-that-came-in-from-the-cold/Minder%20%281991%29%20SE8%20-%20EP12%20The%20Coach%20That%20Came%20in%20from%20the%20Cold.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/minder-1991-se-8-ep-12-the-coach-that-came-in-from-the-cold/Minder%20%281991%29%20SE8%20-%20EP12%20The%20Coach%20That%20Came%20in%20from%20the%20Cold.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-bcce13d81003",
+      "title": "Bas les masques - Heliomonde - 1993",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/1993-mireille-dumas-heliomonde",
+      "streamUrl": "https://archive.org/download/1993-mireille-dumas-heliomonde/1993_mireille_dumas_heliomonde.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/1993-mireille-dumas-heliomonde/1993_mireille_dumas_heliomonde.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-98280568450a",
+      "title": "16mm prints The twilight zone S01EP2 viacom Doom (1959/1979",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 2015,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/img-6370_202406",
+      "streamUrl": "https://archive.org/download/img-6370_202406/IMG_6370.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/img-6370_202406/IMG_6370.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-2935f966b1e6",
+      "title": "My Cousin Rachel (1983 03 21 BBC, UK, Pt 3 4 .. 47.34m)",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1983,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/my-cousin-rachel-1983-03-21-bbc-uk-pt-3-4-..-47.34m",
+      "streamUrl": "https://archive.org/download/my-cousin-rachel-1983-03-21-bbc-uk-pt-3-4-..-47.34m/My%20Cousin%20Rachel%20%281983-03-21%20BBC%2C%20UK%2C%20Pt%203-4%20..%2047.34m%29.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/my-cousin-rachel-1983-03-21-bbc-uk-pt-3-4-..-47.34m/My%20Cousin%20Rachel%20%281983-03-21%20BBC%2C%20UK%2C%20Pt%203-4%20..%2047.34m%29.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-6ba18ae6681a",
+      "title": "Musikladen - Beat Club Studio - Emmylou Harris & The Hot Band - March 26, 1977",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/musikladen-beat-club-studio-emmylou-harris-the-hot-band-march-26-1977",
+      "streamUrl": "https://archive.org/download/musikladen-beat-club-studio-emmylou-harris-the-hot-band-march-26-1977/Musikladen%20-%20Beat%20Club%20Studio%20-%20Emmylou%20Harris%20%26%20The%20Hot%20Band%20-%20March%2026%2C%201977.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/musikladen-beat-club-studio-emmylou-harris-the-hot-band-march-26-1977/Musikladen%20-%20Beat%20Club%20Studio%20-%20Emmylou%20Harris%20%26%20The%20Hot%20Band%20-%20March%2026%2C%201977.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-7be09d973b35",
+      "title": "Mothra, They Are Not",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 2023,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/mothra-they-are-not",
+      "streamUrl": "https://archive.org/download/mothra-they-are-not/Mothra%2C%20They%20Are%20Not.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/mothra-they-are-not/Mothra%2C%20They%20Are%20Not.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-a641401723b3",
+      "title": "WKRP In Cincinnati: Season 01 Episodes 19-20 I Do, I Do... For Now/Young Master Carlson",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 2020,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/wkrp-in-cincinnati-season-01-episodes-19-20-i-do-i-do...-for-nowyoung-master-carlson",
+      "streamUrl": "https://archive.org/download/wkrp-in-cincinnati-season-01-episodes-19-20-i-do-i-do...-for-nowyoung-master-carlson/WKRP%20In%20Cincinnati%20S01E19-20%20I%20Do%2C%20I%20Do...%20For%20Now-Young%20Master%20Carlson.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/wkrp-in-cincinnati-season-01-episodes-19-20-i-do-i-do...-for-nowyoung-master-carlson/WKRP%20In%20Cincinnati%20S01E19-20%20I%20Do%2C%20I%20Do...%20For%20Now-Young%20Master%20Carlson.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-2f3d9c22c72d",
+      "title": "Lu Ryden interviews Jerry Van Dyke at Bimbo's 365 on KNTV, circa 1967",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1967,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/hsj2023-17_kntv_ryden_jerry_van_dyke",
+      "streamUrl": "https://archive.org/download/hsj2023-17_kntv_ryden_jerry_van_dyke/hsj2023-17_kntv_ryden_jerry_van_dyke_part1.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/hsj2023-17_kntv_ryden_jerry_van_dyke/hsj2023-17_kntv_ryden_jerry_van_dyke_part1.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-e81b19bd8316",
+      "title": "BCTV News Hour Access - BC Hydro and the Revelstoke Dam 1976",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1976,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/httpsarchive.orgdetailsbctv.access.bchydrorevelstokedam1976",
+      "streamUrl": "https://archive.org/download/httpsarchive.orgdetailsbctv.access.bchydrorevelstokedam1976/1976.Sept.BC.Hydro.%26.the.Revelstoke.Dam.BCTV.Access.VTS_01_1.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/httpsarchive.orgdetailsbctv.access.bchydrorevelstokedam1976/1976.Sept.BC.Hydro.%26.the.Revelstoke.Dam.BCTV.Access.VTS_01_1.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-f14d62bf63a8",
+      "title": "Human Target - Rick Springfield, Signy Coleman",
       "type": "vod",
       "category": "Classic Series",
       "year": 1992,
@@ -43318,118 +43087,55 @@
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/amazing-live-sea-monkeys-08",
-      "streamUrl": "https://archive.org/download/amazing-live-sea-monkeys-08/Amazing%20Live%20Sea%20Monkeys%20-%2008.mp4",
+      "posterUrl": "https://archive.org/services/img/human-target-1.1",
+      "streamUrl": "https://archive.org/download/human-target-1.1/Human%20Target%20-%201.1.ia.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/amazing-live-sea-monkeys-08/Amazing%20Live%20Sea%20Monkeys%20-%2008.mp4",
+          "streamUrl": "https://archive.org/download/human-target-1.1/Human%20Target%20-%201.1.ia.mp4",
           "format": "mp4"
         }
       ]
     },
     {
-      "id": "vod-65326d75bee8",
-      "title": "America By Design (1987)- Public Places and Monuments (Ep. 4)",
+      "id": "vod-4347e8772c95",
+      "title": "Junior's Double Date",
       "type": "vod",
       "category": "Classic Series",
-      "year": 2024,
+      "year": null,
       "imdbId": "",
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/america-by-design-1987-public-places-and-monuments-ep.-4",
-      "streamUrl": "https://archive.org/download/america-by-design-1987-public-places-and-monuments-ep.-4/America%20By%20Design%20%281987%29-%20Public%20Places%20and%20Monuments%20%28Ep.%204%29.mp4",
+      "posterUrl": "https://archive.org/services/img/life_of_riley_-_2x18_-_juniors_couble_date",
+      "streamUrl": "https://archive.org/download/life_of_riley_-_2x18_-_juniors_couble_date/life_of_riley_-_2x18_-_juniors_couble_date_agk.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/america-by-design-1987-public-places-and-monuments-ep.-4/America%20By%20Design%20%281987%29-%20Public%20Places%20and%20Monuments%20%28Ep.%204%29.mp4",
+          "streamUrl": "https://archive.org/download/life_of_riley_-_2x18_-_juniors_couble_date/life_of_riley_-_2x18_-_juniors_couble_date_agk.mp4",
           "format": "mp4"
         }
       ]
     },
     {
-      "id": "vod-6f3e90889ade",
-      "title": "All My Children (February 4, 1994)",
+      "id": "vod-92fe94a22ade",
+      "title": "A Young Mans Fancy",
       "type": "vod",
       "category": "Classic Series",
-      "year": 2021,
+      "year": null,
       "imdbId": "",
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/all-my-children-february-4-1994",
-      "streamUrl": "https://archive.org/download/all-my-children-february-4-1994/All%20My%20Children%20%28February%204%2C%201994%29.ia.mp4",
+      "posterUrl": "https://archive.org/services/img/life_of_riley_-_5x26_-_a_young_mans_fancy",
+      "streamUrl": "https://archive.org/download/life_of_riley_-_5x26_-_a_young_mans_fancy/life_of_riley_-_5x26_-_a_young_mans_fancy_agk.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/all-my-children-february-4-1994/All%20My%20Children%20%28February%204%2C%201994%29.ia.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-cfd0dd6572d6",
-      "title": "All My Children (June 9, 1992)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 2021,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/all-my-children-june-9-1992",
-      "streamUrl": "https://archive.org/download/all-my-children-june-9-1992/All%20My%20Children%20%28June%209%2C%201992%29.ia.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/all-my-children-june-9-1992/All%20My%20Children%20%28June%209%2C%201992%29.ia.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-49b72ee1e6a3",
-      "title": "All My Children- March 2, 1994 (most)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 2021,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/all-my-children-march-2-1994-most",
-      "streamUrl": "https://archive.org/download/all-my-children-march-2-1994-most/All%20My%20Children-%20March%202%2C%201994%20%28most%29.ia.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/all-my-children-march-2-1994-most/All%20My%20Children-%20March%202%2C%201994%20%28most%29.ia.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-5a441f5abe2d",
-      "title": "All Is Forgiven - Bess Armstrong, Shawnee Smith",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1986,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/all-is-forgiven-1.5",
-      "streamUrl": "https://archive.org/download/all-is-forgiven-1.5/All%20Is%20Forgiven%20-%201.5.ia.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/all-is-forgiven-1.5/All%20Is%20Forgiven%20-%201.5.ia.mp4",
+          "streamUrl": "https://archive.org/download/life_of_riley_-_5x26_-_a_young_mans_fancy/life_of_riley_-_5x26_-_a_young_mans_fancy_agk.mp4",
           "format": "mp4"
         }
       ]
@@ -43456,22 +43162,22 @@
       ]
     },
     {
-      "id": "vod-77fa856be9d2",
-      "title": "A Horseman Riding By (1978 Ep03) 1903 An Outbreak Of Romance",
+      "id": "vod-8142e22ef9ff",
+      "title": "Julia Child & More Company - Summer Dinner",
       "type": "vod",
       "category": "Classic Series",
-      "year": 1978,
+      "year": 1979,
       "imdbId": "",
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/a-horseman-riding-by-ep-03-1903-an-outbreak-of-romance",
-      "streamUrl": "https://archive.org/download/a-horseman-riding-by-ep-03-1903-an-outbreak-of-romance/A%20Horseman%20Riding%20By%20Ep03%201903%20An%20Outbreak%20of%20Romance.mp4",
+      "posterUrl": "https://archive.org/services/img/julia-child-more-company",
+      "streamUrl": "https://archive.org/download/julia-child-more-company/Julia%20Child%20%26%20More%20Company.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/a-horseman-riding-by-ep-03-1903-an-outbreak-of-romance/A%20Horseman%20Riding%20By%20Ep03%201903%20An%20Outbreak%20of%20Romance.mp4",
+          "streamUrl": "https://archive.org/download/julia-child-more-company/Julia%20Child%20%26%20More%20Company.mp4",
           "format": "mp4"
         }
       ]
@@ -43498,64 +43204,64 @@
       ]
     },
     {
-      "id": "vod-384087ca5f7f",
-      "title": "You Bet Your Life - 1956-1957 outtakes",
+      "id": "vod-dc29284f9d35",
+      "title": "''Life with Elizabeth'' - Misc episode No. 12",
       "type": "vod",
       "category": "Classic Series",
-      "year": 1957,
+      "year": 1953,
       "imdbId": "",
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/YouBetYourLife19561957Outtakes",
-      "streamUrl": "https://archive.org/download/YouBetYourLife19561957Outtakes/You%20Bet%20Your%20Life%20-%201956-1957%20outtakes.mp4",
+      "posterUrl": "https://archive.org/services/img/lifeWithElizabeth-MiscEpisodeNo.12",
+      "streamUrl": "https://archive.org/download/lifeWithElizabeth-MiscEpisodeNo.12/LifeWithElizabethMisc12.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/YouBetYourLife19561957Outtakes/You%20Bet%20Your%20Life%20-%201956-1957%20outtakes.mp4",
+          "streamUrl": "https://archive.org/download/lifeWithElizabeth-MiscEpisodeNo.12/LifeWithElizabethMisc12.mp4",
           "format": "mp4"
         }
       ]
     },
     {
-      "id": "vod-f29c9df56fa0",
-      "title": "Unsold TV Pilot - Meet the Family",
+      "id": "vod-0c82a274d337",
+      "title": "''Life with Elizabeth'' - Misc episode No. 8",
       "type": "vod",
       "category": "Classic Series",
-      "year": 1954,
+      "year": 1953,
       "imdbId": "",
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/meetthefamily",
-      "streamUrl": "https://archive.org/download/meetthefamily/meetthefamily.mp4",
+      "posterUrl": "https://archive.org/services/img/lifeWithElizabeth-MiscEpisodeNo.8",
+      "streamUrl": "https://archive.org/download/lifeWithElizabeth-MiscEpisodeNo.8/LifeWithElizabethMisc8.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/meetthefamily/meetthefamily.mp4",
+          "streamUrl": "https://archive.org/download/lifeWithElizabeth-MiscEpisodeNo.8/LifeWithElizabethMisc8.mp4",
           "format": "mp4"
         }
       ]
     },
     {
-      "id": "vod-40f1d2a6393b",
-      "title": "Quatermass and the Pit - Episode One",
+      "id": "vod-780e08d777eb",
+      "title": "Late Night With David Letterman (May 15, 1986)",
       "type": "vod",
       "category": "Classic Series",
-      "year": 1958,
+      "year": 2025,
       "imdbId": "",
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/QuatermassAndThePit-EpisodeOne",
-      "streamUrl": "https://archive.org/download/QuatermassAndThePit-EpisodeOne/QuatermassAndThePit-Episode1.mp4",
+      "posterUrl": "https://archive.org/services/img/late-night-with-david-letterman-may-15-1986",
+      "streamUrl": "https://archive.org/download/late-night-with-david-letterman-may-15-1986/Late%20Night%20with%20David%20Letterman%20%28May%2015%2C%201986%29.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/QuatermassAndThePit-EpisodeOne/QuatermassAndThePit-Episode1.mp4",
+          "streamUrl": "https://archive.org/download/late-night-with-david-letterman-may-15-1986/Late%20Night%20with%20David%20Letterman%20%28May%2015%2C%201986%29.mp4",
           "format": "mp4"
         }
       ]
@@ -43582,476 +43288,50 @@
       ]
     },
     {
-      "id": "vod-7066fd801bab",
-      "title": "ACASP 001",
+      "id": "vod-f13c080da531",
+      "title": "MSNBC Morning Blend (October 9, 1999)",
       "type": "vod",
       "category": "Classic Series",
-      "year": null,
+      "year": 2024,
       "imdbId": "",
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/acasp-001",
-      "streamUrl": "https://archive.org/download/acasp-001/ACASP_001.ia.mp4",
+      "posterUrl": "https://archive.org/services/img/msnbc-morning-blend-october-9-1999",
+      "streamUrl": "https://archive.org/download/msnbc-morning-blend-october-9-1999/MSNBC%20Morning%20Blend%20%28October%209%2C%201999%29.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/acasp-001/ACASP_001.ia.mp4",
+          "streamUrl": "https://archive.org/download/msnbc-morning-blend-october-9-1999/MSNBC%20Morning%20Blend%20%28October%209%2C%201999%29.mp4",
           "format": "mp4"
         }
       ]
     },
     {
-      "id": "vod-c255e1dd5bfa",
-      "title": "ACASP 002",
+      "id": "vod-de3afde10582",
+      "title": "MSNBC Weekend Magazine With Stone Phillips -October 9, 1999 (partial)",
       "type": "vod",
       "category": "Classic Series",
-      "year": null,
+      "year": 2024,
       "imdbId": "",
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/acasp-002",
-      "streamUrl": "https://archive.org/download/acasp-002/ACASP_002.ia.mp4",
+      "posterUrl": "https://archive.org/services/img/msnbc-weekend-magazine-with-stone-phillips-october-9-1999-partial",
+      "streamUrl": "https://archive.org/download/msnbc-weekend-magazine-with-stone-phillips-october-9-1999-partial/MSNBC%20Weekend%20Magazine%20with%20Stone%20Phillips-%20October%209%2C%201999%20%28partial%29.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/acasp-002/ACASP_002.ia.mp4",
+          "streamUrl": "https://archive.org/download/msnbc-weekend-magazine-with-stone-phillips-october-9-1999-partial/MSNBC%20Weekend%20Magazine%20with%20Stone%20Phillips-%20October%209%2C%201999%20%28partial%29.mp4",
           "format": "mp4"
         }
       ]
     },
     {
-      "id": "vod-44f30a0213c9",
-      "title": "Oliver Twist (1986 Emerald City Productions animated version)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 2025,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/oliver-twist-1986-just-for-kids-animated-release",
-      "streamUrl": "https://archive.org/download/oliver-twist-1986-just-for-kids-animated-release/Oliver%20Twist%20%281986%20Just%20For%20Kids%20animated%20release%29.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/oliver-twist-1986-just-for-kids-animated-release/Oliver%20Twist%20%281986%20Just%20For%20Kids%20animated%20release%29.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-33c483f6dab7",
-      "title": "Broken Arrow S1e12 The Raiders Colorized",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1956,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/brokenarrows1e12theraiders",
-      "streamUrl": "https://archive.org/download/brokenarrows1e12theraiders/Broken%20Arrow%20s1e12%20The%20Raiders.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/brokenarrows1e12theraiders/Broken%20Arrow%20s1e12%20The%20Raiders.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-7a05a43c0f12",
-      "title": "1967. Journey to the Center of the Earth - Episode 9 - The Living City",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 2023,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/1967.-journey-to-the-center-of-the-earth-episode-9-the-living-city",
-      "streamUrl": "https://archive.org/download/1967.-journey-to-the-center-of-the-earth-episode-9-the-living-city/1967.%20Journey%20to%20the%20Center%20of%20the%20Earth%20-%20Episode%209%20-%20The%20Living%20City.ia.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/1967.-journey-to-the-center-of-the-earth-episode-9-the-living-city/1967.%20Journey%20to%20the%20Center%20of%20the%20Earth%20-%20Episode%209%20-%20The%20Living%20City.ia.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-ce9f2e6f9b8d",
-      "title": "The Colgate Comedy Hour (10/4/1953)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/TheColgateComedyHour1041953",
-      "streamUrl": "https://archive.org/download/TheColgateComedyHour1041953/Colgate_Comedy_Hour_10_04_1953.ia.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/TheColgateComedyHour1041953/Colgate_Comedy_Hour_10_04_1953.ia.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-230f8ecf6e11",
-      "title": "''The Kate Smith Evening Hour'' - 4 June 1952 (fragment)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1952,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/TheKateSmithEveningHour4June1952fragment",
-      "streamUrl": "https://archive.org/download/TheKateSmithEveningHour4June1952fragment/The%20Kate%20Smith%20Evening%20Hour%20-%204%20June%201952%20%28fragment%29.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/TheKateSmithEveningHour4June1952fragment/The%20Kate%20Smith%20Evening%20Hour%20-%204%20June%201952%20%28fragment%29.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-220a48b2a2eb",
-      "title": "The Larkins 1x 05 Telly Ho",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1958,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/TheLarkins1x05TellyHo",
-      "streamUrl": "https://archive.org/download/TheLarkins1x05TellyHo/The%20Larkins%201x05%20Telly%20Ho.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/TheLarkins1x05TellyHo/The%20Larkins%201x05%20Telly%20Ho.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-37a6039049b1",
-      "title": "''The Dinah Shore Chevy Show'' - 17 May 1957",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1957,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/TheDinahShoreChevyShow17May1957",
-      "streamUrl": "https://archive.org/download/TheDinahShoreChevyShow17May1957/The%20Dinah%20Shore%20Chevy%20Show%20-%2017%20May%201957.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/TheDinahShoreChevyShow17May1957/The%20Dinah%20Shore%20Chevy%20Show%20-%2017%20May%201957.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-82b5165b2448",
-      "title": "Tell It Like It Is: The V.I.P. Story, 1964",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1964,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/TellItLikeItIs1964",
-      "streamUrl": "https://archive.org/download/TellItLikeItIs1964/Tell%20It%20Like%20It%20Is%20The%20VIP%20Story%201964.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/TellItLikeItIs1964/Tell%20It%20Like%20It%20Is%20The%20VIP%20Story%201964.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-0fba2da75f7d",
-      "title": "The Adventures of Ozzie & Harriet",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/TheAdventuresOfOzzieHarriet_258",
-      "streamUrl": "https://archive.org/download/TheAdventuresOfOzzieHarriet_258/261_UNINVITED_GUESTS.ia.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/TheAdventuresOfOzzieHarriet_258/261_UNINVITED_GUESTS.ia.mp4",
-          "format": "mp4"
-        },
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/TheAdventuresOfOzzieHarriet_496/349_JUNE__THE_GREAT_OUTDOORS.ia.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-d3768fd54f1a",
-      "title": "Viper- Fire Hawk (S1E5)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/ViperFireHawsS1E5",
-      "streamUrl": "https://archive.org/download/ViperFireHawsS1E5/Viper-Fire-Haws-_S1E5_.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/ViperFireHawsS1E5/Viper-Fire-Haws-_S1E5_.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-17b6fbb2fcb0",
-      "title": "Virginia Slims Cigarettes U.S. Television Commercial 01 / 1968-1971",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/VirginiaSlimsCigarettesU.s.TelevisionCommercial0119681971",
-      "streamUrl": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial0119681971/VirginiaSlims_01.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercial0119681971/VirginiaSlims_01.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-1c0f4bab52d8",
-      "title": "Episode 85 | Salem's Lot (2004)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 2023,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/new-video_202308",
-      "streamUrl": "https://archive.org/download/new-video_202308/New%20video.ia.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/new-video_202308/New%20video.ia.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-08c69b9d2b92",
-      "title": "The Alien-a-Thon Episode 3 | Alien 3 (1992)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 2023,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/new-video_20230803",
-      "streamUrl": "https://archive.org/download/new-video_20230803/New%20video.ia.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/new-video_20230803/New%20video.ia.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-19adc65b6cbf",
-      "title": "Virginia Slims Cigarettes U.S. Television Commercial / Humor 05 / 1968-1971",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor051968-1971",
-      "streamUrl": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor051968-1971/VirginiaSlims_Humor_05.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/VirginiaSlimsCigarettesU.s.TelevisionCommercialHumor051968-1971/VirginiaSlims_Humor_05.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-41c3376a97b6",
-      "title": "The Vise – If this be murder (1956)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/ViseIfThisBeMurder10051956",
-      "streamUrl": "https://archive.org/download/ViseIfThisBeMurder10051956/Vise_If_this_be_murder_10_05_1956.ia.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/ViseIfThisBeMurder10051956/Vise_If_this_be_murder_10_05_1956.ia.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-ef7db26f1647",
-      "title": "Vremya_12.11.82",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1982,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/Vremya_12.11.82",
-      "streamUrl": "https://archive.org/download/Vremya_12.11.82/VREMYA_12.11.82.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/Vremya_12.11.82/VREMYA_12.11.82.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-47419fa58e07",
-      "title": "Four Star Playhouse: A Championship Affair",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1954,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/Four_Star_Playhouse--Championship_Affair",
-      "streamUrl": "https://archive.org/download/Four_Star_Playhouse--Championship_Affair/FourStar--Championship_Affair.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/Four_Star_Playhouse--Championship_Affair/FourStar--Championship_Affair.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-7b1f7f634b0e",
-      "title": "Alas Smith and Jones - Series 1, Episode 4 (1984)",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1984,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/alas-smith-and-jones-s-1x-e-4-21-february-1984",
-      "streamUrl": "https://archive.org/download/alas-smith-and-jones-s-1x-e-4-21-february-1984/Alas%20Smith%20and%20Jones%20-%20S1xE4%20%2821%20February%201984%29.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/alas-smith-and-jones-s-1x-e-4-21-february-1984/Alas%20Smith%20and%20Jones%20-%20S1xE4%20%2821%20February%201984%29.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-ac76cd618214",
-      "title": "''The Morey Amsterdam Show'' - Unknown episode, No. 2",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": 1950,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/moreyamsterdam",
-      "streamUrl": "https://archive.org/download/moreyamsterdam/moreyamsterdam.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/moreyamsterdam/moreyamsterdam.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-87354516e841",
-      "title": "Lock Up - Season 1 of 2 - TV Series - 1959 - XviD AVI",
-      "type": "vod",
-      "category": "Classic Series",
-      "year": null,
-      "imdbId": "",
-      "tmdbId": "",
-      "license": "Internet Archive Public Domain / Open License",
-      "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/movieslock-up-season-1-of-2-tv-series-1959-xvid-avi",
-      "streamUrl": "https://archive.org/download/movieslock-up-season-1-of-2-tv-series-1959-xvid-avi/Lock%20Up%20-%20S01E01%20-%20Stake%20Out.mp4",
-      "sources": [
-        {
-          "source": "Internet Archive",
-          "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/movieslock-up-season-1-of-2-tv-series-1959-xvid-avi/Lock%20Up%20-%20S01E01%20-%20Stake%20Out.mp4",
-          "format": "mp4"
-        }
-      ]
-    },
-    {
-      "id": "vod-55e68a42cc12",
-      "title": "Murphy Brown - S05E11 - Till Death or Next Thursday Do We Part",
+      "id": "vod-c37209955de6",
+      "title": "Murphy Brown - S04E19 - Murphy Buys the Farm",
       "type": "vod",
       "category": "Classic Series",
       "year": 1992,
@@ -44059,20 +43339,41 @@
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/murphy-brown-s05E11-till-death-or-next-thursday-do-we-part",
-      "streamUrl": "https://archive.org/download/murphy-brown-s05E11-till-death-or-next-thursday-do-we-part/Murphy%20Brown%20-%20S05E11%20-%20Till%20Death%20or%20Next%20Thursday%20Do%20We%20Part.mp4",
+      "posterUrl": "https://archive.org/services/img/murphy-brown-s04E19-murphy-buys-the-farm",
+      "streamUrl": "https://archive.org/download/murphy-brown-s04E19-murphy-buys-the-farm/Murphy%20Brown%20-%20S04E19%20-%20Murphy%20Buys%20the%20Farm.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/murphy-brown-s05E11-till-death-or-next-thursday-do-we-part/Murphy%20Brown%20-%20S05E11%20-%20Till%20Death%20or%20Next%20Thursday%20Do%20We%20Part.mp4",
+          "streamUrl": "https://archive.org/download/murphy-brown-s04E19-murphy-buys-the-farm/Murphy%20Brown%20-%20S04E19%20-%20Murphy%20Buys%20the%20Farm.mp4",
           "format": "mp4"
         }
       ]
     },
     {
-      "id": "vod-541b2f185bc4",
-      "title": "Murphy Brown - S05E14 - The British Invasion",
+      "id": "vod-ceff79c147a6",
+      "title": "Murphy Brown - S05E10 - Winners Take All",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1992,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/murphy-brown-s05E10-winners-take-all",
+      "streamUrl": "https://archive.org/download/murphy-brown-s05E10-winners-take-all/Murphy%20Brown%20-%20S05E10%20-%20Winners%20Take%20All.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/murphy-brown-s05E10-winners-take-all/Murphy%20Brown%20-%20S05E10%20-%20Winners%20Take%20All.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-fcb65c9fe139",
+      "title": "Murphy Brown - S05E20 - To Market, to Market",
       "type": "vod",
       "category": "Classic Series",
       "year": 1993,
@@ -44080,20 +43381,713 @@
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/murphy-brown-s05E14-the-british-invasion",
-      "streamUrl": "https://archive.org/download/murphy-brown-s05E14-the-british-invasion/Murphy%20Brown%20-%20S05E14%20-%20The%20British%20Invasion.mp4",
+      "posterUrl": "https://archive.org/services/img/murphy-brown-s05E20-to-market-to-market",
+      "streamUrl": "https://archive.org/download/murphy-brown-s05E20-to-market-to-market/Murphy%20Brown%20-%20S05E20%20-%20To%20Market%2C%20to%20Market.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/murphy-brown-s05E14-the-british-invasion/Murphy%20Brown%20-%20S05E14%20-%20The%20British%20Invasion.mp4",
+          "streamUrl": "https://archive.org/download/murphy-brown-s05E20-to-market-to-market/Murphy%20Brown%20-%20S05E20%20-%20To%20Market%2C%20to%20Market.mp4",
           "format": "mp4"
         }
       ]
     },
     {
-      "id": "vod-1373626966d4",
-      "title": "Murphy Brown - S05E25 - One",
+      "id": "vod-9dba329970bf",
+      "title": "Murphy Brown - S03E26 - Uh-Oh (1)",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1991,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/murphy-brown-s03E26-uh-oh-1",
+      "streamUrl": "https://archive.org/download/murphy-brown-s03E26-uh-oh-1/Murphy%20Brown%20-%20S03E26%20-%20Uh-Oh%20%281%29.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/murphy-brown-s03E26-uh-oh-1/Murphy%20Brown%20-%20S03E26%20-%20Uh-Oh%20%281%29.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-db277b4f2779",
+      "title": "Murphy Brown - S07E06 - Humboldt IV: Judgment Day",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1994,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/murphy-brown-s07E06-humboldt-iv-judgment-day",
+      "streamUrl": "https://archive.org/download/murphy-brown-s07E06-humboldt-iv-judgment-day/Murphy%20Brown%20-%20S07E06%20-%20Humboldt%20IV%20-%20Judgment%20day.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/murphy-brown-s07E06-humboldt-iv-judgment-day/Murphy%20Brown%20-%20S07E06%20-%20Humboldt%20IV%20-%20Judgment%20day.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-5f48f8fdf2ef",
+      "title": "Murphy Brown - S07E15 - Requiem For a Crew Guy",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1995,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/murphy-brown-s07E15-requiem-for-a-crew-guy",
+      "streamUrl": "https://archive.org/download/murphy-brown-s07E15-requiem-for-a-crew-guy/Murphy%20Brown%20-%20S07E15%20-%20Requiem%20For%20a%20Crew%20Guy.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/murphy-brown-s07E15-requiem-for-a-crew-guy/Murphy%20Brown%20-%20S07E15%20-%20Requiem%20For%20a%20Crew%20Guy.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-74e92b03ce05",
+      "title": "Murphy Brown - S07E21 - The Good Nephew",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1995,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/murphy-brown-s07E21-the-good-nephew",
+      "streamUrl": "https://archive.org/download/murphy-brown-s07E21-the-good-nephew/Murphy%20Brown%20-%20S07E21%20-%20The%20Good%20Nephew.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/murphy-brown-s07E21-the-good-nephew/Murphy%20Brown%20-%20S07E21%20-%20The%20Good%20Nephew.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-840696afdee4",
+      "title": "Murphy Brown - S07E25 - Retrospective (1)",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1995,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/murphy-brown-s07E25-retrospective-1",
+      "streamUrl": "https://archive.org/download/murphy-brown-s07E25-retrospective-1/Murphy%20Brown%20-%20S07E25%20-%20Retrospective%20%281%29.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/murphy-brown-s07E25-retrospective-1/Murphy%20Brown%20-%20S07E25%20-%20Retrospective%20%281%29.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-37b12db630a7",
+      "title": "Murphy Brown - S08E21 - When A. Lansing Loves a Woman",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1996,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/murphy-brown-s08E21-when-a-lansing-loves-a-woman",
+      "streamUrl": "https://archive.org/download/murphy-brown-s08E21-when-a-lansing-loves-a-woman/Murphy%20Brown%20-%20S08E21%20-%20When%20A.%20Lansing%20Loves%20a%20Woman.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/murphy-brown-s08E21-when-a-lansing-loves-a-woman/Murphy%20Brown%20-%20S08E21%20-%20When%20A.%20Lansing%20Loves%20a%20Woman.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-704857042aa7",
+      "title": "Murphy Brown - S09E02 - Power Play",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1996,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/murphy-brown-s09E02-power-play",
+      "streamUrl": "https://archive.org/download/murphy-brown-s09E02-power-play/Murphy%20Brown%20-%20S09E02%20-%20Power%20Play.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/murphy-brown-s09E02-power-play/Murphy%20Brown%20-%20S09E02%20-%20Power%20Play.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-6ee9f7a8f8f5",
+      "title": "Fuck the Seal Killer!! | Sherlock Holmes: Crimes & Punishments",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 2016,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/new-video_20230714",
+      "streamUrl": "https://archive.org/download/new-video_20230714/New%20video.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/new-video_20230714/New%20video.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-1d96a0d52c29",
+      "title": "Bonus Episode | Léon: The Professional (1994) [video version]",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 2023,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/new-video_20230716",
+      "streamUrl": "https://archive.org/download/new-video_20230716/New%20video.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/new-video_20230716/New%20video.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-940ad162f98b",
+      "title": "Episode 86 | Chapelwaite (2021)",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 2023,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/new-video_20230804",
+      "streamUrl": "https://archive.org/download/new-video_20230804/New%20video.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/new-video_20230804/New%20video.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-c025617bf826",
+      "title": "Episode 87 | The Last Voyage of the Demeter (2023)",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 2023,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/new-video_20230820",
+      "streamUrl": "https://archive.org/download/new-video_20230820/New%20video.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/new-video_20230820/New%20video.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-9f8a672f102b",
+      "title": "Nightmare: Host and Rodney, 1990s Collection 03",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1991,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/nightmare-ksas-collection-03",
+      "streamUrl": "https://archive.org/download/nightmare-ksas-collection-03/NIGHTMARE-KSAS-Collection-03.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/nightmare-ksas-collection-03/NIGHTMARE-KSAS-Collection-03.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-981453874200",
+      "title": "L.A. Kids - African-American Museum",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1991,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/la-kids-african-american-museum-1991",
+      "streamUrl": "https://archive.org/download/la-kids-african-american-museum-1991/LA%20Kids%20-%20African-American%20Museum%20-%201991.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/la-kids-african-american-museum-1991/LA%20Kids%20-%20African-American%20Museum%20-%201991.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-4658e9dfee97",
+      "title": "Law Of The Plainsman TV 1959 colorized s01e02 Full Circle",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1959,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/law-of-the-plainsman-tv-1959-s01e02-full-circle",
+      "streamUrl": "https://archive.org/download/law-of-the-plainsman-tv-1959-s01e02-full-circle/Law%20of%20the%20Plainsman%20TV%201959%20colorized%20s01e02%20Full%20Circle.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/law-of-the-plainsman-tv-1959-s01e02-full-circle/Law%20of%20the%20Plainsman%20TV%201959%20colorized%20s01e02%20Full%20Circle.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-466a543faf04",
+      "title": "Laurel and Hardy Cartoon French Episodes (1966-1967)",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/laurelandhardycartoonfrench",
+      "streamUrl": "https://archive.org/download/laurelandhardycartoonfrench/001.%20Can%27t%20Keep%20a%20Secret%20Agent%20%28French%29.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/laurelandhardycartoonfrench/001.%20Can%27t%20Keep%20a%20Secret%20Agent%20%28French%29.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-15ba60b5900f",
+      "title": "Las Vegas Tourist Board - Frank Sinatra",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1991,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/las-vegas-tourist-board-1991",
+      "streamUrl": "https://archive.org/download/las-vegas-tourist-board-1991/Las%20Vegas%20Tourist%20Board%20-%201991.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/las-vegas-tourist-board-1991/Las%20Vegas%20Tourist%20Board%20-%201991.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-bad58a4421c9",
+      "title": "Bonus Episode | Mothman Festival 2022 [video version]",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 2022,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/new-video_20221215",
+      "streamUrl": "https://archive.org/download/new-video_20221215/New%20video.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/new-video_20221215/New%20video.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-e6c69f9d856c",
+      "title": "Episode 76 | Pet Sematary II (1992) [video version]",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 2023,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/new-video_202306",
+      "streamUrl": "https://archive.org/download/new-video_202306/New%20video.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/new-video_202306/New%20video.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-a82d198e14a8",
+      "title": "NBA: Boston Celtics vs. Los Angeles Lakers- February 18, 1990 (first half)",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 2024,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/nba-boston-celtics-vs.-los-angeles-lakers-february-18-1990-1st-half",
+      "streamUrl": "https://archive.org/download/nba-boston-celtics-vs.-los-angeles-lakers-february-18-1990-1st-half/NBA%20Boston%20Celtics%20vs.%20Los%20Angeles%20Lakers-%20February%2018%2C%201990%20%281st%20half%29.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/nba-boston-celtics-vs.-los-angeles-lakers-february-18-1990-1st-half/NBA%20Boston%20Celtics%20vs.%20Los%20Angeles%20Lakers-%20February%2018%2C%201990%20%281st%20half%29.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-368b94073a4f",
+      "title": "NBC Nightly News September 18, 1970",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1970,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/nbc-19700918",
+      "streamUrl": "https://archive.org/download/nbc-19700918/NBC%E6%99%9A%E9%97%B4%E6%96%B0%E9%97%BB%2019700918.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/nbc-19700918/NBC%E6%99%9A%E9%97%B4%E6%96%B0%E9%97%BB%2019700918.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-9dcaeae828f2",
+      "title": "NBC Nightly News May 25, 1979",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1979,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/nbc-19790525",
+      "streamUrl": "https://archive.org/download/nbc-19790525/NBC%E6%99%9A%E9%97%B4%E6%96%B0%E9%97%BB%2019790525.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/nbc-19790525/NBC%E6%99%9A%E9%97%B4%E6%96%B0%E9%97%BB%2019790525.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-38c866d9b2cf",
+      "title": "NBC Nightly News June 3, 1985",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1985,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/nbc-19850603",
+      "streamUrl": "https://archive.org/download/nbc-19850603/NBC%E6%99%9A%E9%97%B4%E6%96%B0%E9%97%BB%2019850603.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/nbc-19850603/NBC%E6%99%9A%E9%97%B4%E6%96%B0%E9%97%BB%2019850603.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-3300c024e4a7",
+      "title": "No Matter What Shape By The T Bones Jan 15 1966 American Bandstand",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1968,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/no-matter-what-shape-by-the-t-bones",
+      "streamUrl": "https://archive.org/download/no-matter-what-shape-by-the-t-bones/No%20Matter%20What%20Shape%20by%20The%20T-Bones.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/no-matter-what-shape-by-the-t-bones/No%20Matter%20What%20Shape%20by%20The%20T-Bones.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-a0f53718e232",
+      "title": "Domestic Life - Martin Mull, Megan Follows",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1984,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/domestic-life-1.2",
+      "streamUrl": "https://archive.org/download/domestic-life-1.2/Domestic%20Life%20-%201.2.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/domestic-life-1.2/Domestic%20Life%20-%201.2.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-9b5e7d404e32",
+      "title": "Hellbound Full TV Series",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 2021,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/hellbound-full-tv-series",
+      "streamUrl": "https://archive.org/download/hellbound-full-tv-series/hellbound-jiok-season-1-sub-eng-episode-01_480.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/hellbound-full-tv-series/hellbound-jiok-season-1-sub-eng-episode-01_480.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-560d5ab6bff1",
+      "title": "It's Our Community - The 5 Browns",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 2010,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/jcccks-It_s_Our_Community_-_The_5_Browns",
+      "streamUrl": "https://archive.org/download/jcccks-It_s_Our_Community_-_The_5_Browns/It_s_Our_Community_-_The_5_Browns.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/jcccks-It_s_Our_Community_-_The_5_Browns/It_s_Our_Community_-_The_5_Browns.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-ec382c1fc3c6",
+      "title": "Hour Magazine - Gary Collins",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1985,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/hour-magazine-michael-gross-1985",
+      "streamUrl": "https://archive.org/download/hour-magazine-michael-gross-1985/Hour%20Magazine%20-%20Michael%20Gross%20-%201985.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/hour-magazine-michael-gross-1985/Hour%20Magazine%20-%20Michael%20Gross%20-%201985.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-ed006364e2c5",
+      "title": "I Found A Spider And Named Him Pennywise",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/i-found-a-spider-and-named-him-pennywise-horrorpodcast",
+      "streamUrl": "https://archive.org/download/i-found-a-spider-and-named-him-pennywise-horrorpodcast/I%20Found%20a%20Spider%20and%20Named%20Him%20%23Pennywise%20_%20%23horrorpodcast.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/i-found-a-spider-and-named-him-pennywise-horrorpodcast/I%20Found%20a%20Spider%20and%20Named%20Him%20%23Pennywise%20_%20%23horrorpodcast.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-1e0f1a53463a",
+      "title": "' AB '69 — 'I Think It's Going to Rain Today' By Danny Boyd + Part of 'Polk Salad Annie' Aug 2 1969",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1969,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/i-think-its-gonna-rain-today-by-danny-boyd-1969",
+      "streamUrl": "https://archive.org/download/i-think-its-gonna-rain-today-by-danny-boyd-1969/%27AB%20%2769%20%E2%80%94%20I%20Think%20It%27s%20Gonna%20Rain%20Today%20by%20Danny%20Boyd%20%2B%20part%20of%20Poke%20Salad%20Annie%20Aug%202%201969.ia.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/i-think-its-gonna-rain-today-by-danny-boyd-1969/%27AB%20%2769%20%E2%80%94%20I%20Think%20It%27s%20Gonna%20Rain%20Today%20by%20Danny%20Boyd%20%2B%20part%20of%20Poke%20Salad%20Annie%20Aug%202%201969.ia.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-415541d42cab",
+      "title": "Jeeves And Wooster (S1 E1 1990-04-22 BBC] In Court After The Boat Race (aka) Jeeves Arrival",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1991,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/jeeves-and-wooster-s-1-e-1-1990-04-22-bbc-in-court-after-the-boat-race-aka-jeeves-arrival",
+      "streamUrl": "https://archive.org/download/jeeves-and-wooster-s-1-e-1-1990-04-22-bbc-in-court-after-the-boat-race-aka-jeeves-arrival/Jeeves%20and%20Wooster%20%28S1E1%201990-04-22%20BBC%5D%20In%20Court%20After%20the%20Boat%20Race%20%28aka%29%20Jeeves%20Arrival.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/jeeves-and-wooster-s-1-e-1-1990-04-22-bbc-in-court-after-the-boat-race-aka-jeeves-arrival/Jeeves%20and%20Wooster%20%28S1E1%201990-04-22%20BBC%5D%20In%20Court%20After%20the%20Boat%20Race%20%28aka%29%20Jeeves%20Arrival.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-3d770ed20cb3",
+      "title": "Jeannie EP7 \"The Pigeon\" (1973)",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1973,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/jeannie-cartoon-series-e-07",
+      "streamUrl": "https://archive.org/download/jeannie-cartoon-series-e-07/Jeannie%20%20%20Cartoon%20Series%20E07%20The%20Pigeon_%20360p.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/jeannie-cartoon-series-e-07/Jeannie%20%20%20Cartoon%20Series%20E07%20The%20Pigeon_%20360p.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-97eb11a2bd73",
+      "title": "Jimmy Swaggart Crusade (6/20/1981)",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1981,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/jimmy-swaggart-crusade-06-20-1981-06-20-1981",
+      "streamUrl": "https://archive.org/download/jimmy-swaggart-crusade-06-20-1981-06-20-1981/Jimmy%20Swaggart%20Crusade%20%2806-20-1981%29%2006-20-1981.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/jimmy-swaggart-crusade-06-20-1981-06-20-1981/Jimmy%20Swaggart%20Crusade%20%2806-20-1981%29%2006-20-1981.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-2f5b81728aa5",
+      "title": "One Step Beyond S1 E3 EMERGENCY ONLY",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": null,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/S1E3EMERGENCYONLY",
+      "streamUrl": "https://archive.org/download/S1E3EMERGENCYONLY/S1E3%20-%20%20EMERGENCY%20ONLY.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/S1E3EMERGENCYONLY/S1E3%20-%20%20EMERGENCY%20ONLY.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-82a4eda87fae",
+      "title": "Inside Edition - Bougainville Island (partial recording - 04/05/1993)",
       "type": "vod",
       "category": "Classic Series",
       "year": 1993,
@@ -44101,55 +44095,118 @@
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/murphy-brown-s05E25-one",
-      "streamUrl": "https://archive.org/download/murphy-brown-s05E25-one/Murphy%20Brown%20-%20S05E25%20-%20One.mp4",
+      "posterUrl": "https://archive.org/services/img/insideedition-bougainville-19930504",
+      "streamUrl": "https://archive.org/download/insideedition-bougainville-19930504/02%20-%20Inside%20Edition%20-%20Bougainville.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/murphy-brown-s05E25-one/Murphy%20Brown%20-%20S05E25%20-%20One.mp4",
+          "streamUrl": "https://archive.org/download/insideedition-bougainville-19930504/02%20-%20Inside%20Edition%20-%20Bougainville.mp4",
           "format": "mp4"
         }
       ]
     },
     {
-      "id": "vod-82b31cea8186",
-      "title": "Murphy Brown - S03E15 - Hoarse Play",
+      "id": "vod-243d93d2491c",
+      "title": "The Inauguration of our 32nd President (1949)",
       "type": "vod",
       "category": "Classic Series",
-      "year": 1991,
+      "year": null,
       "imdbId": "",
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/murphy-brown-s03E15-hoarse-play",
-      "streamUrl": "https://archive.org/download/murphy-brown-s03E15-hoarse-play/Murphy%20Brown%20-%20S03E15%20-%20Hoarse%20Play.mp4",
+      "posterUrl": "https://archive.org/services/img/inauguration_truman_01_20_1949",
+      "streamUrl": "https://archive.org/download/inauguration_truman_01_20_1949/inauguration_truman_01_20_1949.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/murphy-brown-s03E15-hoarse-play/Murphy%20Brown%20-%20S03E15%20-%20Hoarse%20Play.mp4",
+          "streamUrl": "https://archive.org/download/inauguration_truman_01_20_1949/inauguration_truman_01_20_1949.mp4",
           "format": "mp4"
         }
       ]
     },
     {
-      "id": "vod-5353607a640b",
-      "title": "Murphy Brown - S04E03 - I'm As Much of a Man as I Ever Was",
+      "id": "vod-979c0de98e93",
+      "title": "Generation X - 1996 - MKV",
       "type": "vod",
       "category": "Classic Series",
-      "year": 1991,
+      "year": 1996,
       "imdbId": "",
       "tmdbId": "",
       "license": "Internet Archive Public Domain / Open License",
       "source": "Internet Archive",
-      "posterUrl": "https://archive.org/services/img/murphy-brown-s04E03-i-m-as-much-of-a-man-as-i-ever-was",
-      "streamUrl": "https://archive.org/download/murphy-brown-s04E03-i-m-as-much-of-a-man-as-i-ever-was/Murphy%20Brown%20-%20S04E03%20-%20I%27m%20As%20Much%20of%20a%20Man%20as%20I%20Ever%20Was.mp4",
+      "posterUrl": "https://archive.org/services/img/generation-x-1996-mkv",
+      "streamUrl": "https://archive.org/download/generation-x-1996-mkv/Generation%20X%20-%201996.mp4",
       "sources": [
         {
           "source": "Internet Archive",
           "license": "Internet Archive Public Domain / Open License",
-          "streamUrl": "https://archive.org/download/murphy-brown-s04E03-i-m-as-much-of-a-man-as-i-ever-was/Murphy%20Brown%20-%20S04E03%20-%20I%27m%20As%20Much%20of%20a%20Man%20as%20I%20Ever%20Was.mp4",
+          "streamUrl": "https://archive.org/download/generation-x-1996-mkv/Generation%20X%20-%201996.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-ecc1c9710329",
+      "title": "Kindred - The Embraced - Complete Series 1996",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1996,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/kindred-the-embraced-complete-series-1996",
+      "streamUrl": "https://archive.org/download/kindred-the-embraced-complete-series-1996/Kindred%20-%20The%20Embraced%20S01E01%20-%20Original%20Saga.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/kindred-the-embraced-complete-series-1996/Kindred%20-%20The%20Embraced%20S01E01%20-%20Original%20Saga.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-2306c88bc539",
+      "title": "Hill Street Blues Season 7",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1981,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/hill.street.blues.s-07",
+      "streamUrl": "https://archive.org/download/hill.street.blues.s-07/Hill.street.blues.s07e01.suitcase.sdtv.x264.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/hill.street.blues.s-07/Hill.street.blues.s07e01.suitcase.sdtv.x264.mp4",
+          "format": "mp4"
+        }
+      ]
+    },
+    {
+      "id": "vod-ab6e4b0d9030",
+      "title": "Heimat: A Chronicle of Germany – Tape 6 of 9: The American (1945)",
+      "type": "vod",
+      "category": "Classic Series",
+      "year": 1984,
+      "imdbId": "",
+      "tmdbId": "",
+      "license": "Internet Archive Public Domain / Open License",
+      "source": "Internet Archive",
+      "posterUrl": "https://archive.org/services/img/heimat-a-chronicle-of-germany-tape-6-of-9-the-american-1945-1996-history-vhs",
+      "streamUrl": "https://archive.org/download/heimat-a-chronicle-of-germany-tape-6-of-9-the-american-1945-1996-history-vhs/Heimat%20A%20Chronicle%20of%20Germany%20Tape%206%20of%209%20The%20American%201945%201996%20History%20VHS.mp4",
+      "sources": [
+        {
+          "source": "Internet Archive",
+          "license": "Internet Archive Public Domain / Open License",
+          "streamUrl": "https://archive.org/download/heimat-a-chronicle-of-germany-tape-6-of-9-the-american-1945-1996-history-vhs/Heimat%20A%20Chronicle%20of%20Germany%20Tape%206%20of%209%20The%20American%201945%201996%20History%20VHS.mp4",
           "format": "mp4"
         }
       ]
